@@ -1446,17 +1446,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .quick-nav a { padding: 12px 8px; }
   }
 
-  /* Escritorio: lienzo más ancho y cuadrículas más densas */
-  @media (min-width: 1024px) {
-    :root { --max: 920px; }
-    .hero-shell { --hero-pad-x: 36px; }
-    .video-grid { grid-template-columns: repeat(4, 1fr); }
-    .v-promo-cartridge { grid-column: span 2; grid-template-columns: 150px 1fr; align-self: start; }
-    .v-lead-cartridge { grid-column: span 2; grid-template-columns: calc(50% - 6px) 1fr; }
-    .collab-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    .video-card.video-card-feature { grid-column: span 2; aspect-ratio: 4 / 5; }
-    .video-grid > .v-promo-cartridge:last-child { grid-column: span 4; }
-  }
 
   /* Bento en una sola columna en móvil / tablet pequeña */
   @media (max-width: 640px) {
@@ -1469,6 +1458,101 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .hero-shell { --hero-pad-x: 18px; --hero-portrait: 88px; }
     .hero-top { gap: 12px; }
     h1.name { font-size: 1.9rem; }
+  }
+
+  /* =====================================================================
+     TABLET Y ESCRITORIO
+     >=768px: lienzo más ancho y videos en 4 columnas
+     >=1100px: rejilla de 12 columnas con secciones lado a lado
+     ===================================================================== */
+  @media (min-width: 768px) {
+    :root { --max: 760px; }
+    .video-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    /* las cuatro tarjetas verticales miden lo mismo */
+    .video-grid > .video-card,
+    .video-grid > .video-card.video-card-feature,
+    .video-grid > .video-card.video-promo { grid-column: span 1; aspect-ratio: 9 / 16; }
+    .vf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    /* fila de abajo en tablet: el destacado ocupa todo el ancho y las dos horizontales 2 columnas cada una */
+    .video-grid > .v-lead-cartridge { grid-column: span 4; grid-template-columns: 148px minmax(0, 1fr); align-items: stretch; }
+    .v-lead-cartridge .v-lead-thumb { aspect-ratio: auto; height: 100%; min-height: 176px; }
+    .v-lead-cartridge .v-lead-details { align-self: center; }
+    .video-grid > .v-promo-cartridge { grid-column: span 2; grid-template-columns: 96px minmax(0, 1fr); align-self: start; }
+    .v-promo-cartridge .v-promo-details { padding: 12px; }
+    .collab-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @media (min-width: 1100px) {
+    :root { --max: 1200px; }
+    .wrap { padding-top: 88px; }
+
+    /* la barra rápida queda fija arriba, en el espacio libre sobre el contenido */
+    .quick-nav {
+      position: fixed;
+      top: max(16px, env(safe-area-inset-top, 0px));
+      left: 50%;
+      transform: translateX(-50%);
+      margin: 0;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 32px;
+      align-items: start;
+    }
+    main > * { margin: 0; }
+
+    /* Fila 1: presentación + plataformas */
+    .hero-shell { grid-column: 1 / span 7; grid-row: 1; align-self: stretch; --hero-pad-x: 44px; --hero-portrait: 168px; padding-top: 40px; padding-bottom: 40px; display: flex; flex-direction: column; justify-content: center; }
+    h1.name { font-size: clamp(3.4rem, 5.2vw, 5rem); }
+    .hero-bio { font-size: 1rem; max-width: 56ch; }
+    .scroll-hint { display: none; }
+    .platforms-section { grid-column: 8 / span 5; grid-row: 1; align-self: center; }
+    .platform-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .pbtn { padding: 20px 8px 18px; }
+
+    /* Fila 2: Tenzen en horizontal */
+    .tz-banner { grid-column: 1 / -1; grid-row: 2; display: flex; align-items: center; gap: 40px; padding: 20px 32px; }
+    .tz-link { flex: 1 1 auto; min-width: 0; }
+    .tz-text { flex: 1 1 auto; min-width: 0; }
+    .tz-code-row { margin-top: 0; flex: 0 0 440px; }
+
+    /* Contenido */
+    #content-section { grid-column: 1 / -1; grid-row: 3; }
+    .video-grid { gap: 20px; }
+    /* en escritorio la fila de abajo cabe en una sola línea: destacado 2 columnas + 1 + 1 */
+    .video-grid > .v-lead-cartridge { grid-column: span 2; }
+    .video-grid > .v-promo-cartridge { grid-column: span 1; grid-template-columns: 84px minmax(0, 1fr); }
+
+    /* Kick y Discord lado a lado */
+    .kick-shell { grid-column: 1 / span 6; grid-row: 4; align-self: stretch; }
+    .discord-shell { grid-column: 7 / span 6; grid-row: 4; align-self: stretch; }
+    .breather { grid-column: 1 / -1; grid-row: 5; margin: 24px 0 8px; }
+
+    /* Logros */
+    .achievements-shell { grid-column: 1 / -1; grid-row: 6; padding: 32px; }
+    .achievements-grid { gap: 16px; }
+
+    /* Colaboraciones: dos columnas (formatos + contacto | números) */
+    .collaborations-shell {
+      grid-column: 1 / -1;
+      grid-row: 7;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      column-gap: 56px;
+      align-items: start;
+      padding: 40px;
+    }
+    .collaborations-shell > .collab-heading,
+    .collaborations-shell > .brand-subtitle,
+    .collaborations-shell > .collab-grid,
+    .collaborations-shell > .contact-block { grid-column: 1; }
+    .collaborations-shell > .brand-shell { grid-column: 2; grid-row: 1 / span 4; margin: 0; padding: 0; border-top: 0; }
+    .collaborations-shell > .contact-block { margin-top: 32px; padding-top: 32px; }
+
+    .setup-section { grid-column: 1 / -1; grid-row: 8; }
+    footer { margin-top: 72px; }
   }
 
   /* ---------- Banner Tenzen Studio ---------- */
@@ -1652,7 +1736,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </aside>
 
   <!-- PLATAFORMAS -->
-  <section aria-label="Plataformas" class="reveal">
+  <section aria-label="Plataformas" class="reveal platforms-section">
     <h2 class="section-heading">
       <span>Encuéntrame por acá</span>
     </h2>
@@ -2066,7 +2150,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <!-- LA DRAKYMACHINE -->
-  <section aria-label="La DrakyMachine" class="reveal">
+  <section aria-label="La DrakyMachine" class="reveal setup-section">
     <details class="translucent-shell setup-shell" id="setup-details">
       <summary class="setup-summary sfx-click">
         <div class="setup-summary-left">
