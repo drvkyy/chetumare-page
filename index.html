@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-CL">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -9,16 +9,17 @@
 <!-- Open Graph & Redes Sociales -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Draky — Gaming, tecnología y cultura pop">
-<meta property="og:description" content="KICK Partner, creador de contenido y cultura gamer. Métricas y proyectos.">
+<meta property="og:description" content="Streamer en Twitch, creador de contenido y cultura gamer. Métricas y proyectos.">
 <meta property="og:image" content="https://drvkyy.github.io/chetumare-page/assets/Imagenperfil.webp">
+<meta property="og:image:alt" content="Avatar de Draky">
 <meta property="og:url" content="https://drvkyy.github.io/chetumare-page/">
 <meta property="og:site_name" content="Draky">
 <meta property="og:locale" content="es_CL">
 
 <!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Draky — Gaming, tecnología y cultura pop">
-<meta name="twitter:description" content="KICK Partner, creador de contenido y cultura gamer. Métricas y proyectos.">
+<meta name="twitter:description" content="Streamer en Twitch, creador de contenido y cultura gamer. Métricas y proyectos.">
 <meta name="twitter:image" content="https://drvkyy.github.io/chetumare-page/assets/Imagenperfil.webp">
 <link rel="canonical" href="https://drvkyy.github.io/chetumare-page/">
 
@@ -26,7 +27,7 @@
 <meta name="theme-color" content="#0F0D3A">
 
 <!-- Favicon vectorial -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='25' fill='%230F0D3A'/%3E%3Cpath d='M30 42h40v16H30zm8-14h24v40H38z' fill='%23E3A23C'/%3E%3Ccircle cx='68' cy='40' r='5' fill='%2353FC18'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='25' fill='%230F0D3A'/%3E%3Cpath d='M30 42h40v16H30zm8-14h24v40H38z' fill='%23E3A23C'/%3E%3Ccircle cx='68' cy='40' r='5' fill='%239146FF'/%3E%3C/svg%3E">
 
 <link rel="preload" as="image" href="assets/Imagenperfil.webp" fetchpriority="high">
 <link rel="dns-prefetch" href="https://i.ytimg.com">
@@ -55,7 +56,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "https://instagram.com/by.draky",
     "https://tiktok.com/@by.draky",
     "https://youtube.com/@bydraky",
-    "https://kick.com/srdraky",
+    "https://twitch.tv/MrDraky",
     "https://discord.gg/PCTpK4Z5n"
   ]
 }
@@ -86,7 +87,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     --hair: rgba(255, 255, 255, 0.12);
     --ease: cubic-bezier(0.22, 1, 0.36, 1);
     --accent-dim: rgba(201, 184, 240, 0.16);
-    --live: #53FC18;         /* verde Kick */
+    --live: #53FC18;         /* verde de "listo/copiado" */
+    --twitch: #9146FF;       /* morado Twitch */
+    --twitch-soft: #BF94FF;  /* morado Twitch legible sobre fondo oscuro */
     --discord: #5865F2;      /* azul Discord */
     --text: #FFFFFF;
     --text-muted: #D0C6F0;
@@ -166,7 +169,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
 
   /* Márgenes para que la nav sticky no tape encabezados al saltar */
-  #kick-section,
+  #twitch-section,
   #content-section,
   #metrics-section,
   #collab-section {
@@ -262,13 +265,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     justify-content: center;
     margin-top: 16px;
     color: var(--text-faint);
-    animation: none;
   }
   .scroll-hint svg { width: 18px; height: 18px; }
-  @keyframes bounce-hint {
-    0%, 100% { transform: translateY(0); opacity: 0.55; }
-    50% { transform: translateY(5px); opacity: 1; }
-  }
 
   /* Títulos de sección: van directo sobre las rayas, con contorno */
   h2.section-heading {
@@ -315,21 +313,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     box-shadow: none;
     transition: transform 0.12s var(--ease), box-shadow 0.12s ease;
   }
-  .pbtn:hover { transform: none; box-shadow: 0 8px 0 var(--ink);
-    box-shadow: none;
-    background: var(--card-2);
-  }
-  .pbtn:active { transform: scale(0.98); box-shadow: 0 2px 0 var(--ink);
-    box-shadow: none;
-  }
-  .pbtn svg { width: 18px; height: 18px; color: var(--accent);
-    color: var(--text-muted);
-  }
-  .pbtn-kick svg { width: 16px; height: 16px; }
+  .pbtn:hover { background: var(--card-2); }
+  .pbtn:active { transform: scale(0.98); }
+  .pbtn svg { width: 18px; height: 18px; color: var(--text-muted); }
   .pbtn-ig:hover svg { color: #FF5C98; }
   .pbtn-tt:hover svg { color: #3DE8E8; }
   .pbtn-yt:hover svg { color: #FF4A4A; }
-  .pbtn-kick:hover svg { color: var(--live); }
+  .pbtn-twitch:hover svg { color: var(--twitch-soft); }
   .pbtn span { font-size: 0.78rem; font-weight: 600; }
   .pbtn em {
     font-family: 'JetBrains Mono', monospace;
@@ -339,15 +329,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     font-variant-numeric: tabular-nums;
   }
 
-  /* Kick */
-  .kick-shell {
+  /* Twitch */
+  .twitch-shell {
     margin-top: 32px;
-    padding: 24px 24px;
+    padding: 32px 24px 24px;
     overflow: hidden;
-    box-shadow: inset 0 4px 0 var(--live);
-    padding-top: 32px;
+    box-shadow: inset 0 4px 0 var(--twitch);
   }
-  .kick-inner {
+  .twitch-inner {
     position: relative;
     z-index: 1;
     max-width: 72%;
@@ -364,23 +353,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     border-radius: 50%;
     background: var(--text-faint);
     border: 2px solid var(--ink);
-    transition: background 0.2s var(--ease);
   }
   .live-label {
     font-family: 'JetBrains Mono', monospace;
     font-size: 0.74rem;
     font-weight: 700;
     color: var(--text-faint);
-    transition: color 0.2s var(--ease);
   }
-  .live-row[data-live="true"] .status-dot { background: var(--live); }
-  .live-row[data-live="true"] .live-label { color: var(--live); }
-  .kick-shell h2 {
+  .twitch-shell h2 {
     font-family: 'Unbounded', sans-serif;
     font-size: 1.15rem;
     margin: 0 0 8px;
   }
-  .kick-shell p {
+  .twitch-shell p {
     margin: 0 0 20px;
     color: var(--text-muted);
     font-size: 0.9rem;
@@ -401,12 +386,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     box-shadow: 0 5px 0 var(--ink);
     transition: transform 0.12s var(--ease), box-shadow 0.12s ease;
   }
-  .btn-tactile:hover { box-shadow: 0 5px 0 var(--ink); }
   .btn-tactile:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--ink); }
-  .btn-kick { background: var(--live); color: var(--ink); }
-  .btn-kick:hover { background: #6BFF35; }
+  .btn-twitch { background: var(--twitch); color: #FFFFFF; }
+  .btn-twitch:hover { background: #A26BFF; }
 
-  .kick-accent {
+  .twitch-accent {
     position: absolute;
     right: -12px;
     bottom: -16px;
@@ -416,19 +400,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     /* línea blanca fina alrededor del personaje, como en el avatar */
     filter: drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff);
   }
-  .kick-accent img { width: 100%; display: block; }
+  .twitch-accent img { width: 100%; display: block; }
 
 
-  /* Discord (misma lógica que la tarjeta de Kick, con acento azul) */
+  /* Discord (misma lógica que la tarjeta de Twitch, con acento azul) */
   .discord-shell {
     margin-top: 32px;
     padding: 32px 24px 24px;
     overflow: hidden;
     box-shadow: inset 0 4px 0 var(--discord);
   }
-  .discord-inner { position: relative; z-index: 1; max-width: 72%;
-    max-width: 100%;
-  }
+  .discord-inner { position: relative; z-index: 1; }
   .discord-shell .status-dot { background: var(--discord); }
   .discord-shell .live-label { color: var(--text-faint); }
   .discord-shell h2 {
@@ -443,7 +425,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .btn-discord { background: var(--discord); color: #FFFFFF; }
   .btn-discord:hover { background: #6B77F6; }
-  .discord-accent svg { width: 100%; height: auto; display: block; }
 
   /* Contenido destacado */
   .video-grid {
@@ -464,10 +445,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     cursor: pointer;
     transition: transform 0.12s var(--ease), box-shadow 0.12s ease;
   }
-  .v-promo-cartridge:hover { transform: none; box-shadow: 0 8px 0 var(--ink);
-    box-shadow: none;
-    border-color: rgba(255, 255, 255, 0.28);
-  }
+  .v-promo-cartridge:hover { border-color: rgba(255, 255, 255, 0.28); }
   .v-promo-thumb { position: relative; background: var(--ink); }
   .v-promo-thumb img {
     width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;
@@ -499,10 +477,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     cursor: pointer;
     transition: transform 0.12s var(--ease), box-shadow 0.12s ease;
   }
-  .v-lead-cartridge:hover { transform: none; box-shadow: 0 8px 0 var(--ink);
-    box-shadow: none;
-    border-color: rgba(255, 255, 255, 0.28);
-  }
+  .v-lead-cartridge:hover { border-color: rgba(255, 255, 255, 0.28); }
   .v-lead-cartridge .v-lead-thumb {
     aspect-ratio: 9/16;
     height: 100%;
@@ -520,7 +495,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     left: 50%;
     width: 42px;
     height: 42px;
-    margin: -20px 0 0 -20px;
+    transform: translate(-50%, -50%);
     border-radius: 50%;
     background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%23FFFFFF'/%3E%3C/svg%3E") 55% 50% / 18px no-repeat, var(--ink);
     border: 2px solid #FFFFFF;
@@ -530,7 +505,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .v-promo-thumb::after {
     width: 30px;
     height: 30px;
-    margin: -16px 0 0 -16px;
     background-size: 13px, auto;
   }
 
@@ -571,10 +545,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     cursor: pointer;
     transition: transform 0.12s var(--ease), box-shadow 0.12s ease;
   }
-  .video-card:hover { transform: none; box-shadow: 0 8px 0 var(--ink);
-    box-shadow: none;
-    border-color: rgba(255, 255, 255, 0.28);
-  }
+  .video-card:hover { border-color: rgba(255, 255, 255, 0.28); }
   .video-card img {
     width: 100%; height: 100%; object-fit: cover; object-position: center; display: block;
   }
@@ -615,6 +586,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     cursor: pointer;
     border-radius: inherit;
   }
+  /* el contenedor recorta (overflow: hidden): el foco se dibuja hacia adentro */
+  .vf-toggle:focus-visible { outline-offset: -5px; border-radius: 12px; }
   .vf-chip {
     position: absolute;
     top: 12px;
@@ -634,9 +607,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     pointer-events: none;
     transition: opacity 0.2s var(--ease);
   }
-  .vf-chip svg { width: 11px; height: 11px; color: var(--accent);
-    color: var(--text-muted);
-  }
+  .vf-chip svg { width: 11px; height: 11px; color: var(--text-muted); }
   .vf-panel {
     position: absolute;
     left: 12px;
@@ -763,13 +734,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
 
   /* Tarjeta PROMO (Dead as Disco): acento dorado */
-  .video-card.video-promo { border-color: var(--gold); box-shadow: 0 5px 0 var(--ink);
-    box-shadow: none;
-  }
-  .video-card.video-promo:hover { box-shadow: none;
-    border-color: var(--gold);
-    transform: none;
-  }
+  .video-card.video-promo,
+  .video-card.video-promo:hover { border-color: var(--gold); }
   .video-card.video-promo img { transform: scale(1.34); }
   .video-card.video-promo:hover img { transform: scale(1.4); }
   .v-badge.v-badge-promo { background: var(--gold); }
@@ -963,14 +929,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     width: 48px;
     height: 48px;
     border-radius: 14px;
-    background: var(--live);
+    background: var(--gold);
   }
   .achievement-featured .ach-icon-box svg { width: 24px; height: 24px; color: var(--ink); }
   .achievement-featured .ach-title { font-size: 1.05rem; }
   .achievement-featured .ach-desc { font-size: 0.84rem; color: var(--text); }
   .achievement-card:not(.achievement-featured) { flex-direction: column; gap: 12px; }
-
-  .char-peek img { width: 100%; display: block; }
 
   /* Métricas */
   .brand-shell {
@@ -1037,9 +1001,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .metric-lead .metric-bar > span { background: var(--gold); }
 
   .metric-platform { display: flex; align-items: center; gap: 12px; min-width: 110px; }
-  .metric-platform svg { width: 20px; height: 20px; color: var(--accent);
-    color: var(--text-muted);
-  }
+  .metric-platform svg { width: 20px; height: 20px; color: var(--text-muted); }
   .metric-platform span { font-size: 0.88rem; font-weight: 600; }
 
   .metric-stats {
@@ -1139,9 +1101,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     transition: transform 0.12s var(--ease), box-shadow 0.12s ease;
   }
   .copy-btn:hover { background: var(--card-2); }
-  .copy-btn:active { transform: scale(0.98); box-shadow: 0 1px 0 var(--ink);
-    box-shadow: none;
-  }
+  .copy-btn:active { transform: scale(0.98); }
 
   /* Footer (va sobre las rayas: etiquetas con fondo oscuro) */
   footer {
@@ -1266,7 +1226,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     transition: opacity 0.25s var(--ease), visibility 0s;
   }
   .video-modal-shell {
+    width: min(390px, calc(84vh * 9 / 16));
     width: min(390px, calc(84dvh * 9 / 16));
+    max-height: 84vh;
     max-height: 84dvh;
     aspect-ratio: 9 / 16;
     background: #000;
@@ -1341,7 +1303,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .reveal {
     opacity: 0;
     transform: translateY(12px);
-    transition: opacity 0.4s var(--var(--ease)), transform 0.4s var(--ease);
+    transition: opacity 0.4s var(--ease), transform 0.4s var(--ease);
   }
   .reveal.in-view { opacity: 1; transform: translateY(0); }
 
@@ -1399,7 +1361,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     to { opacity: 1; transform: none; }
   }
   .boot-cursor { display: inline-block; margin-left: 4px; }
-  @keyframes boot-blink { 50% { opacity: 0; } }
   .boot-skip {
     position: absolute;
     bottom: 20px;
@@ -1418,7 +1379,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   @media (prefers-reduced-motion: reduce) {
     .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
     .boot-screen { display: none !important; }
-    .scroll-hint { animation: none !important; }
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition-duration: 0.01ms !important; }
     .exclaim, .exclaim:hover { transform: none; }
@@ -1439,8 +1399,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .collaborations-shell { padding: 20px; }
     .collab-grid { grid-template-columns: 1fr; }
     .metric-stats { justify-content: flex-start; width: 100%; }
-    .kick-inner { max-width: 100%; }
-    .kick-accent { opacity: 0.25; right: -25px; }
+    .twitch-inner { max-width: 100%; }
+    .twitch-accent { opacity: 0.25; right: -25px; }
     .retro-toast { left: 20px; right: 20px; bottom: 16px; }
     .quick-nav { font-size: 0.7rem; padding: 0 8px; gap: 2px; }
     .quick-nav a { padding: 12px 8px; }
@@ -1525,8 +1485,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .video-grid > .v-lead-cartridge { grid-column: span 2; }
     .video-grid > .v-promo-cartridge { grid-column: span 2; grid-template-columns: 84px minmax(0, 1fr); }
 
-    /* Kick y Discord lado a lado */
-    .kick-shell { grid-column: 1 / span 6; grid-row: 4; align-self: stretch; }
+    /* Twitch y Discord lado a lado */
+    .twitch-shell { grid-column: 1 / span 6; grid-row: 4; align-self: stretch; }
     .discord-shell { grid-column: 7 / span 6; grid-row: 4; align-self: stretch; }
     .breather { grid-column: 1 / -1; grid-row: 5; margin: 24px 0 8px; }
 
@@ -1635,6 +1595,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .tz-code[data-state="copied"] { border-style: solid; border-color: var(--live); }
   .tz-code[data-state="copied"] .tz-code-hint { color: var(--live); }
 
+  .tz-disclosure {
+    display: block;
+    margin-top: 12px;
+    font-size: .68rem;
+    color: var(--text-muted);
+  }
+  @media (min-width: 1100px) {
+    .tz-banner { flex-wrap: wrap; row-gap: 4px; }
+    .tz-disclosure { flex: 0 0 100%; margin: 0; text-align: right; }
+  }
+
   .tz-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
   @media (max-width: 420px) {
@@ -1654,11 +1625,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <body>
 
 <!-- PANTALLA DE CARGA ESTILO TERMINAL -->
-<div id="boot-screen" class="boot-screen" role="status" aria-live="polite">
+<div id="boot-screen" class="boot-screen">
   <div class="boot-lines">
     <p>[ok] draky-kernel 5.1.0 iniciando…</p>
     <p>[ok] montando /dev/chetumare</p>
-    <p>[ok] iniciando kick.service tiktok.service youtube.service</p>
+    <p>[ok] iniciando twitch.service tiktok.service youtube.service</p>
     <p>[ok] cultura-gamer.target alcanzado</p>
     <p class="boot-ready">listo.<span class="boot-cursor">_</span></p>
   </div>
@@ -1686,7 +1657,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <img src="assets/Imagenperfil.webp" alt="Avatar de Draky" fetchpriority="high">
       </div>
     </div>
-    <p class="hero-bio">Diseñador, creador de contenido y <em>KICK Partner</em> desde el sur de Chile. Exploro videojuegos retro, tecnología, rarezas de internet y cultura pop con un toque de humor y edición al detalle.</p>
+    <p class="hero-bio">Diseñador, creador de contenido y <em>streamer en Twitch</em> desde el sur de Chile. Exploro videojuegos retro, tecnología, rarezas de internet y cultura pop con un toque de humor y edición al detalle.</p>
     <a class="btn-tactile btn-gold hero-cta sfx-click" href="#collab-section" data-track="cta_trabajemos_juntos">Trabajemos juntos</a>
     <div class="scroll-hint" aria-hidden="true">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -1697,7 +1668,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <nav class="quick-nav mono" aria-label="Navegación rápida">
     <a href="#content-section" class="sfx-click">Contenido</a>
     <span class="quick-nav-sep">·</span>
-    <a href="#kick-section" class="sfx-click">Kick</a>
+    <a href="#twitch-section" class="sfx-click">Twitch</a>
     <span class="quick-nav-sep">·</span>
     <a href="#collab-section" class="sfx-click">Colaborar</a>
   </nav>
@@ -1733,6 +1704,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span class="tz-code-hint" id="tz-code-hint">Copiar</span>
       </button>
     </div>
+    <small class="tz-disclosure">Enlace de afiliado: si compras con el link o el código, recibo una comisión.</small>
   </aside>
 
   <!-- PLATAFORMAS -->
@@ -1749,17 +1721,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a class="pbtn pbtn-tt sfx-click" data-track="red_social" data-track-label="tt" href="https://tiktok.com/@by.draky" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 4v9.5a3.5 3.5 0 1 1-3-3.46"/><path d="M14 4c.6 2.3 2.2 3.7 4.5 4"/></svg>
         <span>TikTok</span>
-        <em>11.8K</em>
+        <em>12.3K</em>
       </a>
       <a class="pbtn pbtn-yt sfx-click" data-track="red_social" data-track-label="yt" href="https://youtube.com/@bydraky" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5.5" width="18" height="13" rx="4"/><path d="M10.5 9.5l5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg>
         <span>YouTube</span>
-        <em>2.1K</em>
+        <em>2.2K</em>
       </a>
-      <a class="pbtn pbtn-kick sfx-click" data-track="red_social" data-track-label="kick" href="https://kick.com/srdraky" target="_blank" rel="noopener">
-        <svg viewBox="0 0 512 512" fill="currentColor"><path d="M37 .036h164.448v113.621h54.71v-56.82h54.731V.036h164.448v170.777h-54.73v56.82h-54.711v56.8h54.71v56.82h54.73V512.03H310.89v-56.82h-54.73v-56.8h-54.711v113.62H37V.036z"/></svg>
-        <span>Kick</span>
-        <em>Partner</em>
+      <a class="pbtn pbtn-twitch sfx-click" data-track="red_social" data-track-label="twitch" href="https://twitch.tv/MrDraky" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"/></svg>
+        <span>Twitch</span>
+        <em>En vivo</em>
       </a>
     </div>
   </section>
@@ -1774,13 +1746,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <!-- Últimos videos (más reciente primero) -->
       <button type="button" class="video-card video-trigger" onclick="openVideoModal('BtRqcC_4Xoo')" data-track="video" data-track-label="BtRqcC_4Xoo" aria-label="Reproducir: ConchetuFight salió en las noticias, ¿y los juegos chilenos de verdad?">
         <span class="v-badge">Nuevo</span>
-        <img src="assets/CONCHETUFIGHT.webp" alt="ConchetuFight" loading="lazy" decoding="async">
+        <img src="assets/CONCHETUFIGHT.webp" alt="" loading="lazy" decoding="async">
         <span class="video-label">ConchetuFight salió en las noticias, ¿y los juegos chilenos de verdad?</span>
       </button>
 
       <button type="button" class="video-card video-trigger" onclick="openVideoModal('Kp3mor7iDwg')" data-track="video" data-track-label="Kp3mor7iDwg" aria-label="Reproducir: Bad Ice Cream vuelve y Nitrome admite su error">
         <span class="v-badge">Nuevo</span>
-        <img src="assets/bad%20ice%20cream.webp" alt="Bad Ice Cream" loading="lazy" decoding="async">
+        <img src="assets/bad%20ice%20cream.webp" alt="" loading="lazy" decoding="async">
         <span class="video-label">Bad Ice Cream vuelve y Nitrome admite su error 🍦</span>
       </button>
 
@@ -1791,7 +1763,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>
           Stats
         </span>
-        <img src="assets/HEROBRINE.webp" alt="Herobrine en Minecraft" loading="lazy" decoding="async">
+        <img src="assets/HEROBRINE.webp" alt="" loading="lazy" decoding="async">
         <span class="video-label">CREASTE A HEROBRINE SIN SABERLO</span>
 
         <button type="button" class="vf-toggle" aria-expanded="false" aria-controls="herobrine-stats" aria-label="Ver estadísticas de: Creaste a Herobrine sin saberlo" onclick="toggleFeatureStats(this)" data-track="video_stats_toggle" data-track-label="uCM87ZbrvJ0"></button>
@@ -1833,7 +1805,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
           </div>
 
-          <button type="button" class="vf-play sfx-click" onclick="openVideoModal('uCM87ZbrvJ0')" data-track="video" data-track-label="uCM87ZbrvJ0" aria-label="Reproducir: Creaste a Herobrine sin saberlo">&#9654; Reproducir video</button>
+          <button type="button" class="vf-play" onclick="openVideoModal('uCM87ZbrvJ0')" data-track="video" data-track-label="uCM87ZbrvJ0" aria-label="Reproducir: Creaste a Herobrine sin saberlo">&#9654; Reproducir video</button>
           <p class="vf-note mono">Datos al 18 oct 2026 · vistas de YouTube al 29 oct</p>
         </div>
       </div>
@@ -1845,7 +1817,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>
           Stats
         </span>
-        <img src="https://i.ytimg.com/vi/YhPULgAOIEs/hqdefault.jpg" alt="Peliemo SUAVEMENTE, promo de Dead as Disco" loading="lazy" decoding="async">
+        <img src="https://i.ytimg.com/vi/YhPULgAOIEs/hqdefault.jpg" alt="" loading="lazy" decoding="async">
         <span class="video-label"><span class="promo-tag mono">Dead as Disco · Promo</span>PELIEMO SUAVEMENTE 💀</span>
 
         <button type="button" class="vf-toggle" aria-expanded="false" aria-controls="dad-stats" aria-label="Ver estadísticas de: Peliemo suavemente, promo de Dead as Disco" onclick="toggleFeatureStats(this)" data-track="video_stats_toggle" data-track-label="YhPULgAOIEs"></button>
@@ -1887,7 +1859,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
           </div>
 
-          <button type="button" class="vf-play sfx-click" onclick="openVideoModal('ig:DeGFiNTAH6w')" data-track="video" data-track-label="ig_DeGFiNTAH6w" aria-label="Reproducir: Peliemo SUAVEMENTE">&#9654; Reproducir video</button>
+          <button type="button" class="vf-play" onclick="openVideoModal('ig:DeGFiNTAH6w')" data-track="video" data-track-label="ig_DeGFiNTAH6w" aria-label="Reproducir: Peliemo SUAVEMENTE">&#9654; Reproducir video</button>
           <p class="vf-note mono">Instagram (incluye anuncios) · publicado el 4 oct</p>
         </div>
       </div>
@@ -1895,7 +1867,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <!-- Adobe: formato ancho -->
       <button type="button" class="v-lead-cartridge video-trigger" onclick="openVideoModal('8t7EFloFn7A')" data-track="video" data-track-label="8t7EFloFn7A" aria-label="Reproducir: Una persona está a punto de enterrar a Adobe">
         <span class="v-lead-thumb">
-          <img src="https://i.ytimg.com/vi/8t7EFloFn7A/hqdefault.jpg" alt="Alternativa a Photoshop" loading="lazy" decoding="async">
+          <img src="https://i.ytimg.com/vi/8t7EFloFn7A/hqdefault.jpg" alt="" loading="lazy" decoding="async">
         </span>
         <span class="v-lead-details">
           <span class="v-lead-title">Una persona está a punto de ENTERRAR a Adobe 💀</span>
@@ -1905,7 +1877,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <!-- Bodycam, formato horizontal -->
       <button type="button" class="v-promo-cartridge video-trigger" onclick="openVideoModal('KvYZ5nXEDJU')" data-track="video" data-track-label="KvYZ5nXEDJU" aria-label="Reproducir: ¿Por qué BODYCAM parece real?">
         <span class="v-promo-thumb">
-          <img src="assets/bodycam.webp" alt="Bodycam" loading="lazy" decoding="async">
+          <img src="assets/bodycam.webp" alt="" loading="lazy" decoding="async">
         </span>
         <span class="v-promo-details">
           <span class="v-promo-title">¿Por qué BODYCAM parece real? (Te está engañando)</span>
@@ -1915,19 +1887,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <!-- KICK EN VIVO -->
-  <section class="translucent-shell kick-shell reveal" aria-label="Kick en vivo" id="kick-section">
-    <div class="kick-accent">
-      <img src="assets/Drakyhablando.webp" alt="Draky Kick" loading="lazy" decoding="async">
+  <!-- TWITCH EN VIVO -->
+  <section class="translucent-shell twitch-shell reveal" aria-label="Twitch en vivo" id="twitch-section">
+    <div class="twitch-accent">
+      <img src="assets/Drakyhablando.webp" alt="" loading="lazy" decoding="async">
     </div>
-    <div class="kick-inner">
-      <div class="live-row" data-live="false">
+    <div class="twitch-inner">
+      <div class="live-row">
         <span class="status-dot"></span>
         <span class="live-label">Streams sin horario fijo</span>
       </div>
       <h2>Ven a verme en Stream</h2>
       <p>Streameo seguido, juguemos algo y aprovecha de conversar conmigo.</p>
-      <a class="btn-tactile btn-kick sfx-click" href="https://kick.com/srdraky" target="_blank" rel="noopener">Ver canal en Kick</a>
+      <a class="btn-tactile btn-twitch sfx-click" data-track="red_social" data-track-label="twitch" href="https://twitch.tv/MrDraky" target="_blank" rel="noopener">Ver canal en Twitch</a>
     </div>
   </section>
 
@@ -1945,7 +1917,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <!-- QUIEBRE VISUAL -->
-  <section class="breather reveal" aria-hidden="true">
+  <section class="breather reveal">
     <p>Desde ports imposibles hasta teorías raras de internet —<br><span>sigo encontrando historias que vale la pena contar.</span></p>
   </section>
 
@@ -1956,47 +1928,47 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </h2>
 
     <div class="achievements-grid">
-      <!-- Logro 1: KICK Partner -->
-      <div class="achievement-card achievement-featured sfx-click">
-        <div class="ach-icon-box">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.3l2.3 2.3 4.7-4.7"/></svg>
-        </div>
-        <div class="ach-content">
-          <div class="ach-title-row">
-            <span class="ach-title">KICK Partner</span>
-          </div>
-          <p class="ach-desc">Insignia y canal verificado para streams y directos ocasionales de gaming.</p>
-        </div>
-      </div>
-
-      <!-- Logro 2: Medio Millón -->
-      <div class="achievement-card sfx-click">
+      <!-- Logro 1 (destacado): Vistas del mes -->
+      <div class="achievement-card achievement-featured">
         <div class="ach-icon-box">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 12s4-7 10.5-7 10.5 7 10.5 7-4 7-10.5 7-10.5-7-10.5-7z"/><circle cx="12" cy="12" r="3"/></svg>
         </div>
         <div class="ach-content">
           <div class="ach-title-row">
-            <span class="ach-title">+1.8M Vistas</span>
+            <span class="ach-title">+1.4M Vistas</span>
           </div>
           <p class="ach-desc">Reproducciones en Reels, TikTok y Shorts durante el último mes.</p>
         </div>
       </div>
 
+      <!-- Logro 2: Crecimiento en Instagram -->
+      <div class="achievement-card">
+        <div class="ach-icon-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+        </div>
+        <div class="ach-content">
+          <div class="ach-title-row">
+            <span class="ach-title">+19.7% Seguidores</span>
+          </div>
+          <p class="ach-desc">Crecimiento de la cuenta de Instagram en los últimos 30 días.</p>
+        </div>
+      </div>
+
       <!-- Logro 3: Retención en Shorts -->
-      <div class="achievement-card sfx-click">
+      <div class="achievement-card">
         <div class="ach-icon-box">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.3l5 3.7-5 3.7V8.3z" fill="currentColor" stroke="none"/></svg>
         </div>
         <div class="ach-content">
           <div class="ach-title-row">
-            <span class="ach-title">89.6% Retención</span>
+            <span class="ach-title">88.5% Retención</span>
           </div>
           <p class="ach-desc">Audiencia que decide quedarse a mirar el video en vez de deslizar.</p>
         </div>
       </div>
 
       <!-- Logro 4: Producción Propia -->
-      <div class="achievement-card sfx-click">
+      <div class="achievement-card">
         <div class="ach-icon-box">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.8 2.8-2-2 2.8-2.8z"/></svg>
         </div>
@@ -2052,12 +2024,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="metric-stats">
           <div class="metric-stat-group">
-            <b class="counter-num" data-target="1.88" data-decimals="2" data-suffix="M">1.88M</b>
+            <b class="counter-num" data-target="1.46" data-decimals="2" data-suffix="M">1.46M</b>
             <em>vistas / mes</em>
           </div>
           <div class="metric-stat-group">
-            <b style="color: var(--accent);" class="counter-num" data-target="97.5" data-decimals="1" data-suffix="%">97.5%</b>
-            <em>público nuevo</em>
+            <b style="color: var(--accent);" class="counter-num" data-target="96.6" data-decimals="1" data-suffix="%">96.6%</b>
+            <em>vistas de no seguidores (IG)</em>
           </div>
         </div>
         <span class="ribbon-badge ribbon-gold">Alcance</span>
@@ -2072,15 +2044,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="metric-stats">
           <div class="metric-stat-group">
-            <b class="counter-num" data-target="1.33" data-decimals="2" data-suffix="M">1.33M</b>
+            <b class="counter-num" data-target="1.12" data-decimals="2" data-suffix="M">1.12M</b>
             <em>vistas / mes</em>
           </div>
           <div class="metric-stat-group">
-            <b class="counter-num" data-target="15.1" data-decimals="1" data-suffix="%">15.1%</b>
+            <b class="counter-num" data-target="14.7" data-decimals="1" data-suffix="%">14.7%</b>
             <em>engagement</em>
           </div>
         </div>
-        <span class="metric-bar" aria-hidden="true"><span style="width:70.9%"></span></span>
+        <span class="metric-bar" aria-hidden="true"><span style="width:76.6%"></span></span>
       </div>
 
       <!-- TikTok -->
@@ -2091,15 +2063,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="metric-stats">
           <div class="metric-stat-group">
-            <b class="counter-num" data-target="483.4" data-decimals="1" data-suffix="K">483.4K</b>
+            <b class="counter-num" data-target="218.5" data-decimals="1" data-suffix="K">218.5K</b>
             <em>vistas / mes</em>
           </div>
           <div class="metric-stat-group">
-            <b class="counter-num" data-target="14.2" data-decimals="1" data-suffix="%">14.2%</b>
+            <b class="counter-num" data-target="10.4" data-decimals="1" data-suffix="%">10.4%</b>
             <em>engagement</em>
           </div>
         </div>
-        <span class="metric-bar" aria-hidden="true"><span style="width:25.7%"></span></span>
+        <span class="metric-bar" aria-hidden="true"><span style="width:14.9%"></span></span>
       </div>
 
       <!-- YouTube Shorts -->
@@ -2110,19 +2082,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="metric-stats">
           <div class="metric-stat-group">
-            <b class="counter-num" data-target="63.4" data-decimals="1" data-suffix="K">63.4K</b>
+            <b class="counter-num" data-target="124.8" data-decimals="1" data-suffix="K">124.8K</b>
             <em>vistas / mes</em>
           </div>
           <div class="metric-stat-group">
-            <b class="counter-num" data-target="89.6" data-decimals="1" data-suffix="%">89.6%</b>
+            <b class="counter-num" data-target="88.5" data-decimals="1" data-suffix="%">88.5%</b>
             <em>retención</em>
           </div>
         </div>
-        <span class="metric-bar" aria-hidden="true"><span style="width:3.4%"></span></span>
+        <span class="metric-bar" aria-hidden="true"><span style="width:8.5%"></span></span>
       </div>
     </div>
 
-      <p class="metrics-note mono">Datos de referencia comercial · Paneles de Instagram, TikTok y YouTube Studio, hasta el 17 nov · Actualizado: <time datetime="2026-11">noviembre 2026</time></p>
+      <p class="metrics-note mono">Datos de referencia comercial · Paneles de Instagram, TikTok y YouTube Studio, hasta el 8 dic · Engagement = interacciones / vistas · Actualizado: <time datetime="2026-12">diciembre 2026</time></p>
     </div>
 
     <div class="contact-block">
@@ -2199,7 +2171,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- FOOTER -->
   <footer>
     <a href="#top" class="back-to-top mono sfx-click">↑ Volver arriba</a>
-    <p style="margin: 0; font-size: 0.76rem; color: var(--text-faint);" class="mono">&copy; Draky. Todos los derechos reservados.</p>
+    <p style="margin: 0; font-size: 0.76rem; color: var(--text-faint);" class="mono">&copy; 2026 Draky. Todos los derechos reservados.</p>
   </footer>
 
 </div>
@@ -2208,7 +2180,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="video-modal-backdrop" id="video-modal" onclick="handleModalBackdropClick(event)">
   <div class="video-modal-shell" role="dialog" aria-modal="true" aria-label="Reproductor de video">
     <button class="modal-close-btn" id="modal-close-btn" onclick="closeVideoModal()" aria-label="Cerrar video">&times;</button>
-    <iframe id="video-iframe" src="" title="Reproductor de video destacado" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <iframe id="video-iframe" title="Reproductor de video destacado" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
   </div>
 </div>
 
@@ -2228,8 +2200,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if (!boot) return;
 
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Solo se muestra en la primera visita de este navegador
     let alreadyBooted = false;
-    try { alreadyBooted = sessionStorage.getItem('draky-booted') === '1'; } catch (e) {}
+    try { alreadyBooted = localStorage.getItem('draky-booted') === '1'; } catch (e) {}
 
     if (reduceMotion || alreadyBooted) {
       boot.remove();
@@ -2240,12 +2213,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     function finishBoot() {
       boot.classList.add('boot-hide');
-      try { sessionStorage.setItem('draky-booted', '1'); } catch (e) {}
+      try { localStorage.setItem('draky-booted', '1'); } catch (e) {}
       document.body.style.overflow = '';
       setTimeout(() => boot.remove(), 450);
     }
 
-    const autoTimer = setTimeout(finishBoot, 900);
+    const autoTimer = setTimeout(finishBoot, 750);
 
     boot.addEventListener('click', () => { clearTimeout(autoTimer); finishBoot(); });
     document.getElementById('boot-skip').addEventListener('click', (e) => {
@@ -2256,7 +2229,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     document.addEventListener('keydown', function skipBootKey() {
       clearTimeout(autoTimer);
       finishBoot();
-      document.removeEventListener('keydown', skipBootKey);
     }, { once: true });
   })();
 
@@ -2356,12 +2328,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   function copyEmail() {
     const email = 'drakydzn@gmail.com';
-    playItemGet();
-    triggerHaptic(30);
+    const btn = document.getElementById('copy-btn');
+
+    function notifyFail() {
+      btn.innerText = 'Cópialo a mano';
+      setTimeout(() => { btn.innerText = 'Copiar correo'; }, 2000);
+    }
 
     function notifySuccess() {
-      const btn = document.getElementById('copy-btn');
       const toast = document.getElementById('retro-toast');
+      playItemGet();
 
       btn.innerText = 'Copiado';
       btn.style.background = 'var(--live)';
@@ -2383,13 +2359,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard.writeText(email)
         .then(notifySuccess)
-        .catch(() => fallbackCopy(email, notifySuccess));
+        .catch(() => fallbackCopy(email, notifySuccess, notifyFail));
     } else {
-      fallbackCopy(email, notifySuccess);
+      fallbackCopy(email, notifySuccess, notifyFail);
     }
   }
 
-  function fallbackCopy(text, callback) {
+  // execCommand no lanza error al fallar: devuelve false, hay que revisarlo
+  function fallbackCopy(text, onSuccess, onFail) {
     const tempInput = document.createElement('textarea');
     tempInput.value = text;
     tempInput.style.position = 'fixed';
@@ -2397,13 +2374,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     document.body.appendChild(tempInput);
     tempInput.focus();
     tempInput.select();
-    try {
-      document.execCommand('copy');
-      callback();
-    } catch (err) {
-      window.location.href = `mailto:${text}`;
-    }
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (err) {}
     document.body.removeChild(tempInput);
+    ok ? onSuccess() : onFail();
   }
 
   // ---------- Código de descuento del banner Tenzen ----------
@@ -2414,7 +2388,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     let timer;
 
     function done(ok) {
-      if (ok) { btn.setAttribute('data-state', 'copied'); }
+      if (ok) { btn.setAttribute('data-state', 'copied'); playItemGet(); }
       hint.textContent = ok ? 'Copiado' : 'Cópialo a mano';
       clearTimeout(timer);
       timer = setTimeout(() => {
@@ -2437,7 +2411,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     }
 
     btn.addEventListener('click', async () => {
-      playItemGet();
       const code = btn.getAttribute('data-code');
       try {
         await navigator.clipboard.writeText(code);
@@ -2461,6 +2434,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       : `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
     modal.classList.add('open');
     document.body.style.overflow = 'hidden';
+    // el resto de la página queda fuera del alcance del teclado y lectores
+    const page = document.querySelector('.wrap');
+    if (page) page.inert = true;
     const closeBtn = document.getElementById('modal-close-btn');
     if (closeBtn) closeBtn.focus();
   }
@@ -2470,8 +2446,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     const modal = document.getElementById('video-modal');
     const iframe = document.getElementById('video-iframe');
     modal.classList.remove('open');
-    iframe.src = '';
+    iframe.removeAttribute('src');
     document.body.style.overflow = '';
+    const page = document.querySelector('.wrap');
+    if (page) page.inert = false;
     if (lastFocusedTrigger && typeof lastFocusedTrigger.focus === 'function') {
       lastFocusedTrigger.focus();
     }
