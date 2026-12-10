@@ -86,19 +86,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     --lilac: #C9B8F0;        /* solo para la pegatina del saludo */
     --hair: rgba(255, 255, 255, 0.12);
     --ease: cubic-bezier(0.22, 1, 0.36, 1);
-    --accent-dim: rgba(201, 184, 240, 0.16);
     --live: #53FC18;         /* verde de "listo/copiado" */
     --twitch: #9146FF;       /* morado Twitch */
-    --twitch-soft: #BF94FF;  /* morado Twitch legible sobre fondo oscuro */
     --discord: #5865F2;      /* azul Discord */
     --text: #FFFFFF;
     --text-muted: #D0C6F0;
     --text-faint: #9F93D0;
     --radius-shell: 20px;
     --radius-slot: 12px;
-    --radius-tag: 8px;
     --bd: 3px;
-    --hard: 0 6px 0 var(--ink);
     --max: 680px;
     /* contorno de texto para títulos que van directo sobre las rayas */
     --outline: -3px 0 0 var(--ink), 3px 0 0 var(--ink), 0 -3px 0 var(--ink), 0 3px 0 var(--ink),
@@ -151,7 +147,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     background: var(--gold);
     color: var(--ink);
     font-weight: 600;
-    font-size: 0.82rem;
+    font-size: 0.8125rem;
     padding: 12px 16px;
     border: var(--bd) solid var(--ink);
     border-radius: 10px;
@@ -216,7 +212,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     align-items: center;
     font-family: 'Unbounded', sans-serif;
     font-weight: 700;
-    font-size: 0.88rem;
+    font-size: 0.875rem;
     color: var(--ink);
     background: var(--lilac);
     border: var(--bd) solid var(--ink);
@@ -250,7 +246,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .hero-bio {
     margin: 20px 0 0;
     color: var(--text-muted);
-    font-size: 0.88rem;
+    font-size: 0.875rem;
     line-height: 1.5;
     text-wrap: balance;
   }
@@ -305,7 +301,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 3px;
+    gap: 4px;
     padding: 12px 8px 12px;
     background: var(--card);
     border: 1px solid var(--hair);
@@ -314,17 +310,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     transition: transform 0.12s var(--ease), box-shadow 0.12s ease;
   }
   .pbtn:hover { background: var(--card-2); }
+  .pbtn:hover svg { color: var(--gold); }
   .pbtn:active { transform: scale(0.98); }
   .pbtn svg { width: 18px; height: 18px; color: var(--text-muted); }
-  .pbtn-ig:hover svg { color: #FF5C98; }
-  .pbtn-tt:hover svg { color: #3DE8E8; }
-  .pbtn-yt:hover svg { color: #FF4A4A; }
-  .pbtn-twitch:hover svg { color: var(--twitch-soft); }
-  .pbtn span { font-size: 0.78rem; font-weight: 600; }
+  .pbtn span { font-size: 0.75rem; font-weight: 600; }
   .pbtn em {
     font-family: 'JetBrains Mono', monospace;
     font-style: normal;
-    font-size: 0.7rem;
+    font-size: 0.6875rem;
     color: var(--text-faint);
     font-variant-numeric: tabular-nums;
   }
@@ -347,16 +340,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     gap: 8px;
     margin-bottom: 8px;
   }
-  .status-dot {
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background: var(--text-faint);
-    border: 2px solid var(--ink);
-  }
   .live-label {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 0.74rem;
+    font-size: 0.75rem;
     font-weight: 700;
     color: var(--text-faint);
   }
@@ -368,7 +354,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .twitch-shell p {
     margin: 0 0 20px;
     color: var(--text-muted);
-    font-size: 0.9rem;
+    font-size: 0.875rem;
   }
 
   /* Botones planos con sombra dura */
@@ -378,15 +364,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     justify-content: center;
     gap: 8px;
     font-weight: 600;
-    font-size: 0.86rem;
+    font-size: 0.875rem;
     padding: 12px 24px;
     border-radius: 12px;
     border: var(--bd) solid var(--ink);
     cursor: pointer;
-    box-shadow: 0 5px 0 var(--ink);
+    box-shadow: 0 4px 0 var(--ink);
     transition: transform 0.12s var(--ease), box-shadow 0.12s ease;
   }
-  .btn-tactile:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--ink); }
+  .btn-tactile:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--ink); }
+  .btn-soft { background: var(--card-2); color: var(--text); }
+  .btn-soft:hover { background: var(--stripe); }
   .btn-twitch { background: var(--twitch); color: #FFFFFF; }
   .btn-twitch:hover { background: #A26BFF; }
 
@@ -411,7 +399,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     box-shadow: inset 0 4px 0 var(--discord);
   }
   .discord-inner { position: relative; z-index: 1; }
-  .discord-shell .status-dot { background: var(--discord); }
   .discord-shell .live-label { color: var(--text-faint); }
   .discord-shell h2 {
     font-family: 'Unbounded', sans-serif;
@@ -421,7 +408,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .discord-shell p {
     margin: 0 0 20px;
     color: var(--text-muted);
-    font-size: 0.9rem;
+    font-size: 0.875rem;
   }
   .btn-discord { background: var(--discord); color: #FFFFFF; }
   .btn-discord:hover { background: #6B77F6; }
@@ -458,7 +445,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     align-items: flex-start;
   }
   .v-promo-title {
-    font-size: 0.82rem;
+    font-size: 0.8125rem;
     font-weight: 600;
     color: var(--text);
     line-height: 1.35;
@@ -513,7 +500,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     top: 12px;
     left: 12px;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 0.65rem;
+    font-size: 0.6875rem;
     font-weight: 700;
     background: #FFFFFF;
     color: var(--ink);
@@ -526,7 +513,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
 
   .v-lead-title {
-    font-size: 0.94rem;
+    font-size: 1rem;
     font-weight: 600;
     color: var(--text);
     margin-top: 8px;
@@ -554,7 +541,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     left: 0; right: 0; bottom: 0;
     padding: 32px 12px 12px;
     background: linear-gradient(to top, rgba(6, 4, 26, 0.97) 25%, transparent);
-    font-size: 0.8rem;
+    font-size: 0.8125rem;
     font-weight: 600;
     color: var(--text);
     line-height: 1.3;
@@ -596,9 +583,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     display: inline-flex;
     align-items: center;
     gap: 4px;
-    font-size: 0.62rem;
+    font-size: 0.6875rem;
     font-weight: 600;
-    letter-spacing: 0.06em;
     color: var(--text);
     background: var(--ink);
     border: 2px solid #FFFFFF;
@@ -661,7 +647,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .vf-close:hover { color: var(--text); }
   .vf-total {
     margin: 0 0 12px;
-    font-size: 0.78rem;
+    font-size: 0.75rem;
     color: var(--text-muted);
   }
   .vf-total b {
@@ -675,7 +661,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .vf-plat {
     display: block;
     margin-bottom: 4px;
-    font-size: 0.62rem;
+    font-size: 0.6875rem;
     font-weight: 600;
     color: var(--text-faint);
   }
@@ -696,14 +682,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .vf-grid b {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 0.86rem;
+    font-size: 0.875rem;
     font-weight: 700;
     color: var(--text);
     line-height: 1.15;
     font-variant-numeric: tabular-nums;
   }
   .vf-grid span {
-    font-size: 0.6rem;
+    font-size: 0.6875rem;
     line-height: 1.25;
     color: var(--text-muted);
   }
@@ -717,7 +703,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     color: var(--ink);
     font: inherit;
     font-weight: 600;
-    font-size: 0.86rem;
+    font-size: 0.875rem;
     cursor: pointer;
     box-shadow: 0 4px 0 #FFFFFF;
     transition: transform 0.12s var(--ease), box-shadow 0.12s ease;
@@ -725,7 +711,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .vf-play:active { transform: translateY(3px); box-shadow: 0 1px 0 #FFFFFF; }
   .vf-note {
     margin: 12px 0 0;
-    font-size: 0.6rem;
+    font-size: 0.6875rem;
     color: var(--text-faint);
     text-align: center;
   }
@@ -737,18 +723,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .video-card.video-promo,
   .video-card.video-promo:hover { border-color: var(--gold); }
   .video-card.video-promo img { transform: scale(1.34); }
-  .video-card.video-promo:hover img { transform: scale(1.4); }
   .v-badge.v-badge-promo { background: var(--gold); }
   .promo-tag {
     display: block;
-    margin-bottom: 3px;
-    font-size: 0.62rem;
+    margin-bottom: 4px;
+    font-size: 0.6875rem;
     font-weight: 600;
     color: var(--gold);
   }
   @media (max-width: 640px) {
     .video-card.video-card-feature { aspect-ratio: 2 / 3; }
-    .video-card .video-label { font-size: 0.72rem; padding: 24px 12px 12px; }
+    .video-card .video-label { font-size: 0.75rem; padding: 24px 12px 12px; }
     .vf-panel { left: 6px; right: 6px; bottom: 6px; padding: 12px; max-height: calc(100% - 12px); }
     .vf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
@@ -830,12 +815,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .spec-label {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 0.64rem;
+    font-size: 0.6875rem;
     font-weight: 700;
     color: var(--text-faint);
   }
   .spec-val {
-    font-size: 0.8rem;
+    font-size: 0.8125rem;
     font-weight: 600;
     color: var(--text);
     white-space: normal;
@@ -851,14 +836,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .software-label {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 0.66rem;
+    font-size: 0.6875rem;
     font-weight: 700;
     color: var(--text-faint);
   }
   .software-tags { display: flex; flex-wrap: wrap; gap: 8px; }
   .sw-badge {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 0.74rem;
+    font-size: 0.75rem;
     font-weight: 700;
     padding: 4px 12px;
     background: var(--card-2);
@@ -910,9 +895,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .ach-icon-box svg { width: 18px; height: 18px; color: var(--text-muted); }
   .ach-content { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
   .ach-title-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-  .ach-title { font-size: 0.82rem; font-weight: 600; color: var(--text); }
+  .ach-title { font-size: 0.8125rem; font-weight: 600; color: var(--text); }
+  .ach-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+    font-size: 1.5rem;
+    line-height: 1.1;
+    color: var(--text);
+    font-variant-numeric: tabular-nums;
+  }
+  .ach-title-row { align-items: baseline; }
+  .achievement-featured .ach-num { font-size: 2rem; }
   .ach-desc {
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     color: var(--text-muted);
     line-height: 1.35;
     margin: 0;
@@ -932,8 +927,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     background: var(--gold);
   }
   .achievement-featured .ach-icon-box svg { width: 24px; height: 24px; color: var(--ink); }
-  .achievement-featured .ach-title { font-size: 1.05rem; }
-  .achievement-featured .ach-desc { font-size: 0.84rem; color: var(--text); }
+  .achievement-featured .ach-title { font-size: 1rem; }
+  .achievement-featured .ach-desc { font-size: 0.8125rem; color: var(--text); }
   .achievement-card:not(.achievement-featured) { flex-direction: column; gap: 12px; }
 
   /* Métricas */
@@ -949,13 +944,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .collaborations-shell h3 {
     font-family: 'Unbounded', sans-serif;
-    font-size: 1.05rem;
+    font-size: 1rem;
     margin: 0 0 8px;
   }
   .brand-subtitle {
     margin: 0 0 20px;
     color: var(--text-muted);
-    font-size: 0.9rem;
+    font-size: 0.875rem;
   }
 
   .metrics-list {
@@ -1002,7 +997,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   .metric-platform { display: flex; align-items: center; gap: 12px; min-width: 110px; }
   .metric-platform svg { width: 20px; height: 20px; color: var(--text-muted); }
-  .metric-platform span { font-size: 0.88rem; font-weight: 600; }
+  .metric-platform span { font-size: 0.875rem; font-weight: 600; }
 
   .metric-stats {
     display: flex;
@@ -1015,7 +1010,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .metric-stat-group { display: flex; flex-direction: column; }
   .metric-stat-group b {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 1.05rem;
+    font-size: 1rem;
     font-weight: 700;
     color: var(--text);
     line-height: 1.1;
@@ -1023,14 +1018,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .metric-stat-group em {
     font-style: normal;
-    font-size: 0.68rem;
+    font-size: 0.6875rem;
     color: var(--text-faint);
   }
   .metric-lead .metric-stat-group em { color: var(--text-muted); }
 
   .ribbon-badge {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 0.68rem;
+    font-size: 0.6875rem;
     font-weight: 700;
     padding: 3px 8px;
     border: 2px solid var(--ink);
@@ -1049,7 +1044,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .metrics-note {
     margin: 0 0 16px;
     color: var(--text-faint);
-    font-size: 0.68rem;
+    font-size: 0.6875rem;
     line-height: 1.5;
   }
 
@@ -1073,6 +1068,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     align-items: center;
     justify-content: space-between;
     gap: 12px;
+    flex-wrap: wrap;
     background: var(--card-2);
     border: 1px solid var(--hair);
     padding: 8px 12px 8px 16px;
@@ -1081,7 +1077,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .contact-email-val {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 0.84rem;
+    font-size: 0.8125rem;
     color: var(--text-muted);
     min-width: 0;
     overflow-wrap: anywhere;
@@ -1091,7 +1087,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     border: 1px solid var(--hair);
     color: var(--text);
     font-family: 'JetBrains Mono', monospace;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     font-weight: 700;
     padding: 4px 16px;
     min-height: 44px;
@@ -1113,7 +1109,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     text-align: center;
   }
   .back-to-top {
-    font-size: 0.78rem;
+    font-size: 0.75rem;
     font-weight: 600;
     color: var(--text);
     background: var(--ink);
@@ -1149,7 +1145,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .section-kicker {
     display: block;
     color: var(--text-faint);
-    font-size: 0.64rem;
+    font-size: 0.6875rem;
     font-weight: 600;
   }
   .collab-grid {
@@ -1180,12 +1176,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     background: var(--card);
     border: 1px solid var(--hair);
     color: var(--text-muted);
-    font: 800 0.68rem/1 'JetBrains Mono', monospace;
+    font: 600 0.6875rem/1 'JetBrains Mono', monospace;
   }
   .collab-icon svg { width: 18px; height: 18px; }
-  .collab-item > div { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
-  .collab-item b { font-size: 0.82rem; line-height: 1.25; }
-  .collab-item > div > span { color: var(--text-muted); font-size: 0.72rem; line-height: 1.4; }
+  .collab-item > div { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+  .collab-item b { font-size: 0.8125rem; line-height: 1.25; }
+  .collab-item > div > span { color: var(--text-muted); font-size: 0.75rem; line-height: 1.4; }
 
   /* Los hijos de los botones de video son <span>: se comportan como bloques */
   .video-trigger .v-promo-thumb, .video-trigger .v-lead-thumb, .video-trigger .v-lead-details,
@@ -1292,12 +1288,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .toast-content { display: flex; flex-direction: column; }
   .toast-header {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 0.65rem;
+    font-size: 0.6875rem;
     font-weight: 700;
     color: var(--accent);
-    letter-spacing: 0.05em;
   }
-  .toast-body { font-size: 0.78rem; font-weight: 600; color: var(--text); }
+  .toast-body { font-size: 0.75rem; font-weight: 600; color: var(--text); }
 
   /* Reveal */
   .reveal {
@@ -1322,7 +1317,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     background: var(--ink);
     border: 1px solid var(--hair);
     border-radius: 999px;
-    font-size: 0.76rem;
+    font-size: 0.75rem;
   }
   .quick-nav a { color: var(--text-muted); font-weight: 600; padding: 12px 8px; transition: color 0.15s var(--ease); }
   .quick-nav a:hover { color: var(--text); }
@@ -1335,7 +1330,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     background: var(--bg-base);
     color: var(--text-muted);
     font-family: 'JetBrains Mono', monospace;
-    font-size: 0.82rem;
+    font-size: 0.8125rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -1369,7 +1364,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     border: 2px solid rgba(255,255,255,0.5);
     color: var(--text-muted);
     font-family: 'JetBrains Mono', monospace;
-    font-size: 0.7rem;
+    font-size: 0.6875rem;
     padding: 8px 12px;
     border-radius: 8px;
     cursor: pointer;
@@ -1402,7 +1397,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .twitch-inner { max-width: 100%; }
     .twitch-accent { opacity: 0.25; right: -25px; }
     .retro-toast { left: 20px; right: 20px; bottom: 16px; }
-    .quick-nav { font-size: 0.7rem; padding: 0 8px; gap: 2px; }
+    .quick-nav { font-size: 0.6875rem; padding: 0 8px; gap: 2px; }
     .quick-nav a { padding: 12px 8px; }
   }
 
@@ -1501,19 +1496,49 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       display: grid;
       grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       column-gap: 56px;
+      grid-template-rows: repeat(5, auto) 1fr;
       align-items: start;
       padding: 40px;
     }
     .collaborations-shell > .collab-heading,
     .collaborations-shell > .brand-subtitle,
     .collaborations-shell > .collab-grid,
+    .collaborations-shell > .case-block,
     .collaborations-shell > .contact-block { grid-column: 1; }
-    .collaborations-shell > .brand-shell { grid-column: 2; grid-row: 1 / span 4; margin: 0; padding: 0; border-top: 0; }
+    .collaborations-shell > .brand-shell { grid-column: 2; grid-row: 1 / span 6; margin: 0; padding: 0; border-top: 0; }
     .collaborations-shell > .contact-block { margin-top: 32px; padding-top: 32px; }
 
     .setup-section { grid-column: 1 / -1; grid-row: 8; }
     footer { margin-top: 72px; }
   }
+
+  /* Caso y audiencia */
+  .case-block { margin-top: 20px; padding: 20px; background: var(--card-2); border: 1px solid var(--hair); border-radius: var(--radius-slot); }
+  .case-block h3 { margin: 4px 0 16px; }
+  .case-grid, .aud-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .case-stat, .aud-stat { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .case-stat b, .aud-stat b { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 1.5rem; line-height: 1.1; color: var(--text); font-variant-numeric: tabular-nums; }
+  .aud-stat b { font-size: 1.25rem; }
+  .case-stat:first-child b { color: var(--accent); }
+  .case-stat span, .aud-stat span { font-size: 0.75rem; line-height: 1.35; color: var(--text-muted); }
+  .case-note { margin: 16px 0 0; font-size: 0.75rem; line-height: 1.5; color: var(--text-faint); }
+  .aud-block { margin-top: 28px; padding-top: 28px; border-top: 1px solid var(--hair); }
+  .reach-callout { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 20px; margin: 0 0 20px; padding: 20px; background: var(--card-2); border: 1px solid var(--hair); border-radius: 12px; }
+  .reach-callout b { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 2.5rem; line-height: 1; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .reach-callout p { flex: 1 1 200px; margin: 0; font-size: 0.875rem; line-height: 1.5; color: var(--text); }
+  .reach-callout strong { font-family: 'JetBrains Mono', monospace; font-weight: 700; color: var(--text); }
+  .aud-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+  .aud-tab { font: inherit; font-size: 0.8125rem; font-weight: 600; min-height: 44px; padding: 8px 16px; border-radius: 8px; border: 1px solid var(--hair); background: transparent; color: var(--text-muted); cursor: pointer; transition: background-color 0.15s var(--ease), color 0.15s var(--ease), border-color 0.15s var(--ease); }
+  .aud-tab:hover { color: var(--text); }
+  .aud-tab[aria-pressed="true"] { background: var(--stripe); color: var(--text); border-color: rgba(255, 255, 255, 0.28); }
+  .aud-block .brand-subtitle { margin-bottom: 16px; }
+  .aud-grid { margin-bottom: 20px; }
+  .aud-countries { display: flex; flex-direction: column; gap: 8px; margin-bottom: 20px; }
+  .aud-row { display: grid; grid-template-columns: 80px minmax(0, 1fr) 48px; align-items: center; gap: 12px; font-size: 0.8125rem; color: var(--text-muted); }
+  .aud-row b { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 700; text-align: right; color: var(--text); font-variant-numeric: tabular-nums; }
+  .aud-bar { height: 8px; border-radius: 999px; background: var(--ink); overflow: hidden; }
+  .aud-bar > span { display: block; height: 100%; border-radius: inherit; background: var(--text-faint); }
+  .aud-row:first-child .aud-bar > span { background: var(--gold); }
 
   /* ---------- Banner Tenzen Studio ---------- */
   .tz-banner {
@@ -1543,37 +1568,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .tz-icons img:nth-child(3) { --r:  3deg; }
   .tz-icons img:nth-child(4) { --r:  8deg; }
 
-  .tz-text { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+  .tz-text { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
   .tz-kicker {
-    font-size: .75rem; font-weight: 600;
+    font-size: 0.75rem; font-weight: 600;
     color: var(--gold);
   }
   .tz-title {
     font-family: 'Unbounded', 'Plus Jakarta Sans', sans-serif;
-    font-size: 1.02rem; font-weight: 700; line-height: 1.2; color: var(--text);
+    font-size: 1rem; font-weight: 700; line-height: 1.2; color: var(--text);
   }
 
-  /* Texto rotativo: una línea por app, solo CSS */
-  .tz-rotor { position: relative; display: block; height: 1.3em; font-size: .76rem; color: var(--text-muted); }
-  .tz-rotor span {
-    position: absolute; left: 0; top: 0; width: 100%;
-    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-    opacity: 0; animation: tz-rot 9.6s ease-in-out infinite;
-  }
-  .tz-rotor span:nth-child(2) { animation-delay: 2.4s; }
-  .tz-rotor span:nth-child(3) { animation-delay: 4.8s; }
-  .tz-rotor span:nth-child(4) { animation-delay: 7.2s; }
-  @keyframes tz-rot {
-    0%   { opacity: 0; transform: translateY(8px); }
-    4%, 21% { opacity: 1; transform: translateY(0); }
-    25%, 100% { opacity: 0; transform: translateY(-8px); }
-  }
+  .tz-rotor { display: block; font-size: 0.75rem; line-height: 1.4; color: var(--text-muted); }
   .tz-rotor b { color: var(--gold); font-weight: 600; }
 
   /* Fila del código */
   .tz-code-row { display: flex; align-items: center; gap: 12px; margin-top: 16px; flex-wrap: wrap; }
   .tz-off {
-    font-family: 'Unbounded', sans-serif; font-weight: 700; font-size: .9rem;
+    font-family: 'Unbounded', sans-serif; font-weight: 700; font-size: 0.875rem;
     padding: 8px 12px; border-radius: 10px;
     color: var(--ink); background: var(--gold);
     border: var(--bd) solid var(--ink);
@@ -1583,7 +1594,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     flex: 1 1 200px; min-width: 0; min-height: 44px;
     display: flex; align-items: center; justify-content: space-between; gap: 12px;
     padding: 8px 12px 8px 16px;
-    font-size: .88rem; font-weight: 600; letter-spacing: .08em; color: var(--text);
+    font-size: 0.875rem; font-weight: 600; letter-spacing: .08em; color: var(--text);
     background: var(--ink);
     border: 2px dashed var(--gold);
     border-radius: 10px; cursor: pointer;
@@ -1591,14 +1602,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .tz-code:hover { background: #0D0A33; }
   .tz-code:active { transform: scale(.98); }
-  .tz-code-hint { font-size: .75rem; color: var(--gold); white-space: nowrap; }
+  .tz-code-hint { font-size: 0.75rem; color: var(--gold); white-space: nowrap; }
   .tz-code[data-state="copied"] { border-style: solid; border-color: var(--live); }
   .tz-code[data-state="copied"] .tz-code-hint { color: var(--live); }
 
   .tz-disclosure {
     display: block;
     margin-top: 12px;
-    font-size: .68rem;
+    font-size: 0.6875rem;
     color: var(--text-muted);
   }
   @media (min-width: 1100px) {
@@ -1606,19 +1617,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .tz-disclosure { flex: 0 0 100%; margin: 0; text-align: right; }
   }
 
-  .tz-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
   @media (max-width: 420px) {
     .tz-link { gap: 12px; }
     .tz-icons img { width: 38px; height: 38px; margin-left: -12px; }
-    .tz-title { font-size: .92rem; }
+    .tz-title { font-size: 0.875rem; }
   }
 
   /* Accesibilidad: sin movimiento */
   @media (prefers-reduced-motion: reduce) {
     .tz-icons img { animation: none !important; }
-    .tz-rotor span { animation: none !important; opacity: 0; }
-    .tz-rotor span:first-child { opacity: 1; }
   }
 </style>
 </head>
@@ -1686,13 +1694,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span class="tz-text">
         <span class="tz-kicker mono">Lo que uso · Tenzen Studio</span>
         <strong class="tz-title">Software creativo sin suscripción</strong>
-        <span class="tz-rotor mono" aria-hidden="true">
-          <span><b>Photon</b> · alternativa a Photoshop · gratis</span>
-          <span><b>Light</b> · alternativa a Lightroom · $59 una vez</span>
-          <span><b>Vector</b> · alternativa a Illustrator · $59 una vez</span>
-          <span><b>Capture</b> · grabador y editor de video · $59</span>
-        </span>
-        <span class="tz-sr">Photon es gratis. Light, Vector y Capture cuestan 59 dólares una sola vez. La suite completa cuesta 89 dólares.</span>
+        <span class="tz-rotor mono"><b>Photon</b> gratis · <b>Light</b>, <b>Vector</b> y <b>Capture</b> $59 c/u, pago único</span>
       </span>
     </a>
 
@@ -1704,7 +1706,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span class="tz-code-hint" id="tz-code-hint">Copiar</span>
       </button>
     </div>
-    <small class="tz-disclosure">Enlace de afiliado: si compras con el link o el código, recibo una comisión.</small>
+    <small class="tz-disclosure">Enlace de afiliado: si compras con el link o el código, recibo una comisión</small>
   </aside>
 
   <!-- PLATAFORMAS -->
@@ -1716,22 +1718,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a class="pbtn pbtn-ig sfx-click" data-track="red_social" data-track-label="ig" href="https://instagram.com/by.draky" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
         <span>Instagram</span>
-        <em>4.3K</em>
+        <em data-d="ig.seg">4.3K</em>
       </a>
       <a class="pbtn pbtn-tt sfx-click" data-track="red_social" data-track-label="tt" href="https://tiktok.com/@by.draky" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 4v9.5a3.5 3.5 0 1 1-3-3.46"/><path d="M14 4c.6 2.3 2.2 3.7 4.5 4"/></svg>
         <span>TikTok</span>
-        <em>12.3K</em>
+        <em data-d="tt.seg">12.3K</em>
       </a>
       <a class="pbtn pbtn-yt sfx-click" data-track="red_social" data-track-label="yt" href="https://youtube.com/@bydraky" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5.5" width="18" height="13" rx="4"/><path d="M10.5 9.5l5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg>
         <span>YouTube</span>
-        <em>2.2K</em>
+        <em data-d="yt.subs">2.2K</em>
       </a>
       <a class="pbtn pbtn-twitch sfx-click" data-track="red_social" data-track-label="twitch" href="https://twitch.tv/MrDraky" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"/></svg>
         <span>Twitch</span>
-        <em>En vivo</em>
+        <em>Directos</em>
       </a>
     </div>
   </section>
@@ -1764,7 +1766,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           Stats
         </span>
         <img src="assets/HEROBRINE.webp" alt="" loading="lazy" decoding="async">
-        <span class="video-label">CREASTE A HEROBRINE SIN SABERLO</span>
+        <span class="video-label">Creaste a Herobrine sin saberlo</span>
 
         <button type="button" class="vf-toggle" aria-expanded="false" aria-controls="herobrine-stats" aria-label="Ver estadísticas de: Creaste a Herobrine sin saberlo" onclick="toggleFeatureStats(this)" data-track="video_stats_toggle" data-track-label="uCM87ZbrvJ0"></button>
 
@@ -1818,7 +1820,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           Stats
         </span>
         <img src="https://i.ytimg.com/vi/YhPULgAOIEs/hqdefault.jpg" alt="" loading="lazy" decoding="async">
-        <span class="video-label"><span class="promo-tag mono">Dead as Disco · Promo</span>PELIEMO SUAVEMENTE 💀</span>
+        <span class="video-label"><span class="promo-tag mono">Dead as Disco · Promo</span>Peliemo suavemente 💀</span>
 
         <button type="button" class="vf-toggle" aria-expanded="false" aria-controls="dad-stats" aria-label="Ver estadísticas de: Peliemo suavemente, promo de Dead as Disco" onclick="toggleFeatureStats(this)" data-track="video_stats_toggle" data-track-label="YhPULgAOIEs"></button>
 
@@ -1870,7 +1872,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <img src="https://i.ytimg.com/vi/8t7EFloFn7A/hqdefault.jpg" alt="" loading="lazy" decoding="async">
         </span>
         <span class="v-lead-details">
-          <span class="v-lead-title">Una persona está a punto de ENTERRAR a Adobe 💀</span>
+          <span class="v-lead-title">Una persona está a punto de enterrar a Adobe 💀</span>
         </span>
       </button>
 
@@ -1894,7 +1896,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="twitch-inner">
       <div class="live-row">
-        <span class="status-dot"></span>
         <span class="live-label">Streams sin horario fijo</span>
       </div>
       <h2>Ven a verme en Stream</h2>
@@ -1907,7 +1908,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="translucent-shell discord-shell reveal" aria-label="Comunidad en Discord" id="discord-section">
         <div class="discord-inner">
       <div class="live-row">
-        <span class="status-dot"></span>
         <span class="live-label">Comunidad</span>
       </div>
       <h2>Únete a Drakulones</h2>
@@ -1935,9 +1935,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="ach-content">
           <div class="ach-title-row">
-            <span class="ach-title">+1.4M Vistas</span>
+            <span class="ach-num" data-d="logro.vistas">+1.4M</span><span class="ach-title">vistas</span>
           </div>
-          <p class="ach-desc">Reproducciones en Reels, TikTok y Shorts durante el último mes.</p>
+          <p class="ach-desc">Reproducciones en Reels, TikTok y Shorts durante el último mes</p>
         </div>
       </div>
 
@@ -1948,9 +1948,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="ach-content">
           <div class="ach-title-row">
-            <span class="ach-title">+19.7% Seguidores</span>
+            <span class="ach-num" data-d="logro.seg">+19.7%</span><span class="ach-title">seguidores</span>
           </div>
-          <p class="ach-desc">Crecimiento de la cuenta de Instagram en los últimos 30 días.</p>
+          <p class="ach-desc">Crecimiento de la cuenta de Instagram en los últimos 30 días</p>
         </div>
       </div>
 
@@ -1961,9 +1961,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="ach-content">
           <div class="ach-title-row">
-            <span class="ach-title">88.5% Retención</span>
+            <span class="ach-num" data-d="logro.ret">88.5%</span><span class="ach-title">retención</span>
           </div>
-          <p class="ach-desc">Audiencia que decide quedarse a mirar el video en vez de deslizar.</p>
+          <p class="ach-desc">Audiencia que decide quedarse a mirar el video en vez de deslizar</p>
         </div>
       </div>
 
@@ -1974,9 +1974,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="ach-content">
           <div class="ach-title-row">
-            <span class="ach-title">Producción Propia</span>
+            <span class="ach-title">Producción propia</span>
           </div>
-          <p class="ach-desc">Grabación, diseño gráfico y montaje técnico resueltos de forma 100% independiente.</p>
+          <p class="ach-desc">Grabación, diseño gráfico y montaje técnico resueltos de forma 100% independiente</p>
         </div>
       </div>
     </div>
@@ -1990,46 +1990,58 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h2>¿Qué podemos hacer juntos?</h2>
       </div>
     </div>
-    <p class="brand-subtitle">Contenido pensado para gaming, tecnología y cultura pop, con foco en edición, humor y una identidad visual propia.</p>
+    <p class="brand-subtitle">Contenido pensado para gaming, tecnología y cultura pop, con foco en edición, humor y una identidad visual propia</p>
 
     <div class="collab-grid">
       <div class="collab-item">
         <span class="collab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 10l3 2-3 2z" fill="currentColor" stroke="none"/></svg></span>
-        <div><b>Shorts &amp; Reels</b><span>Contenido vertical para TikTok, Instagram y YouTube.</span></div>
+        <div><b>Shorts &amp; Reels</b><span>Contenido vertical para TikTok, Instagram y YouTube</span></div>
       </div>
       <div class="collab-item">
         <span class="collab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg></span>
-        <div><b>Reviews &amp; cobertura</b><span>Videojuegos, productos, actualizaciones y primeras impresiones.</span></div>
+        <div><b>Reviews &amp; cobertura</b><span>Videojuegos, productos, actualizaciones y primeras impresiones</span></div>
       </div>
       <div class="collab-item">
         <span class="collab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 7.8a6 6 0 0 1 0 8.4M4.9 4.9a10 10 0 0 0 0 14.2M19.1 4.9a10 10 0 0 1 0 14.2"/></svg></span>
-        <div><b>Streaming</b><span>Integraciones, menciones y contenido alrededor de directos.</span></div>
+        <div><b>Streaming</b><span>Integraciones, menciones y contenido alrededor de directos</span></div>
       </div>
       <div class="collab-item">
         <span class="collab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11a2.1 2.1 0 0 0-3-3L5 16l-1 4z"/><path d="M14 7l3 3"/></svg></span>
-        <div><b>Diseño &amp; edición</b><span>Piezas gráficas y edición audiovisual para proyectos concretos.</span></div>
+        <div><b>Diseño &amp; edición</b><span>Piezas gráficas y edición audiovisual para proyectos concretos</span></div>
       </div>
+    </div>
+
+    <div class="case-block">
+      <span class="section-kicker mono">Caso · Dead as Disco</span>
+      <h3>Promo en Instagram con anuncios</h3>
+      <div class="case-grid">
+        <div class="case-stat"><b>13K</b><span>toques al enlace</span></div>
+        <div class="case-stat"><b>278K</b><span>vistas, 216K de alcance</span></div>
+        <div class="case-stat"><b>57.1%</b><span>retención</span></div>
+      </div>
+      <p class="case-note mono">Reel publicado el 4 oct 2026 · 273.4K de las 278K vistas vinieron de anuncios</p>
     </div>
 
     <div class="brand-shell" id="metrics-section" role="group" aria-labelledby="metrics-title">
       <h3 id="metrics-title">Mis números</h3>
       <p class="brand-subtitle">Rendimiento reciente de mis plataformas principales. Periodo: últimos 28–30 días, según cada plataforma.</p>
 
+    <div class="reach-callout">
+      <b class="counter-num" data-d="ig.noSeg" data-target="96.6" data-decimals="1" data-suffix="%">96.6%</b>
+      <p>de mis vistas en Instagram vienen de gente que no me sigue. En YouTube, <strong data-d="yt.noSusc">98.9%</strong> del tiempo de reproducción es de gente no suscrita.</p>
+    </div>
+
     <div class="metrics-list">
       <!-- Impacto Total -->
       <div class="metric-row metric-lead">
         <div class="metric-platform">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-          <span>Impacto Total</span>
+          <span>Impacto total</span>
         </div>
         <div class="metric-stats">
           <div class="metric-stat-group">
-            <b class="counter-num" data-target="1.46" data-decimals="2" data-suffix="M">1.46M</b>
+            <b class="counter-num" data-d="total.vistas" data-target="1.46" data-decimals="2" data-suffix="M">1.46M</b>
             <em>vistas / mes</em>
-          </div>
-          <div class="metric-stat-group">
-            <b style="color: var(--accent);" class="counter-num" data-target="96.6" data-decimals="1" data-suffix="%">96.6%</b>
-            <em>vistas de no seguidores (IG)</em>
           </div>
         </div>
         <span class="ribbon-badge ribbon-gold">Alcance</span>
@@ -2044,15 +2056,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="metric-stats">
           <div class="metric-stat-group">
-            <b class="counter-num" data-target="1.12" data-decimals="2" data-suffix="M">1.12M</b>
+            <b class="counter-num" data-d="ig.vistas" data-target="1.12" data-decimals="2" data-suffix="M">1.12M</b>
             <em>vistas / mes</em>
           </div>
           <div class="metric-stat-group">
-            <b class="counter-num" data-target="14.7" data-decimals="1" data-suffix="%">14.7%</b>
+            <b class="counter-num" data-d="ig.eng" data-target="14.7" data-decimals="1" data-suffix="%">14.7%</b>
             <em>engagement</em>
           </div>
         </div>
-        <span class="metric-bar" aria-hidden="true"><span style="width:76.6%"></span></span>
+        <span class="metric-bar" aria-hidden="true"><span data-bar="ig" style="width:76.6%"></span></span>
       </div>
 
       <!-- TikTok -->
@@ -2063,15 +2075,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="metric-stats">
           <div class="metric-stat-group">
-            <b class="counter-num" data-target="218.5" data-decimals="1" data-suffix="K">218.5K</b>
+            <b class="counter-num" data-d="tt.vistas" data-target="218.5" data-decimals="1" data-suffix="K">218.5K</b>
             <em>vistas / mes</em>
           </div>
           <div class="metric-stat-group">
-            <b class="counter-num" data-target="10.4" data-decimals="1" data-suffix="%">10.4%</b>
+            <b class="counter-num" data-d="tt.eng" data-target="10.4" data-decimals="1" data-suffix="%">10.4%</b>
             <em>engagement</em>
           </div>
         </div>
-        <span class="metric-bar" aria-hidden="true"><span style="width:14.9%"></span></span>
+        <span class="metric-bar" aria-hidden="true"><span data-bar="tt" style="width:14.9%"></span></span>
       </div>
 
       <!-- YouTube Shorts -->
@@ -2082,19 +2094,41 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="metric-stats">
           <div class="metric-stat-group">
-            <b class="counter-num" data-target="124.8" data-decimals="1" data-suffix="K">124.8K</b>
+            <b class="counter-num" data-d="yt.vistas" data-target="124.8" data-decimals="1" data-suffix="K">124.8K</b>
             <em>vistas / mes</em>
           </div>
           <div class="metric-stat-group">
-            <b class="counter-num" data-target="88.5" data-decimals="1" data-suffix="%">88.5%</b>
+            <b class="counter-num" data-d="yt.ret" data-target="88.5" data-decimals="1" data-suffix="%">88.5%</b>
             <em>retención</em>
           </div>
         </div>
-        <span class="metric-bar" aria-hidden="true"><span style="width:8.5%"></span></span>
+        <span class="metric-bar" aria-hidden="true"><span data-bar="yt" style="width:8.5%"></span></span>
       </div>
     </div>
 
-      <p class="metrics-note mono">Datos de referencia comercial · Paneles de Instagram, TikTok y YouTube Studio, hasta el 8 dic · Engagement = interacciones / vistas · Actualizado: <time datetime="2026-12">diciembre 2026</time></p>
+      <div class="aud-block" id="aud-block">
+      <h3>Mi audiencia</h3>
+      <div class="aud-tabs" role="group" aria-label="Plataforma de la audiencia">
+        <button type="button" class="aud-tab" data-aud="instagram" aria-pressed="true">Instagram</button>
+        <button type="button" class="aud-tab" data-aud="tiktok" aria-pressed="false">TikTok</button>
+        <button type="button" class="aud-tab" data-aud="youtube" aria-pressed="false">YouTube</button>
+      </div>
+      <p class="brand-subtitle" id="aud-sub">Instagram, últimos 30 días</p>
+      <div class="aud-grid">
+        <div class="aud-stat"><b>81%</b><span>entre 18 y 34 años</span></div>
+        <div class="aud-stat"><b>88.5%</b><span>hombres</span></div>
+        <div class="aud-stat"><b>98.6%</b><span>en español</span></div>
+      </div>
+      <div class="aud-countries" id="aud-countries" role="list" aria-label="Países de la audiencia">
+        <div class="aud-row"><span>Chile</span><span class="aud-bar" aria-hidden="true"><span style="width:52.9%"></span></span><b>52.9%</b></div>
+        <div class="aud-row"><span>México</span><span class="aud-bar" aria-hidden="true"><span style="width:15.4%"></span></span><b>15.4%</b></div>
+        <div class="aud-row"><span>Argentina</span><span class="aud-bar" aria-hidden="true"><span style="width:6.3%"></span></span><b>6.3%</b></div>
+        <div class="aud-row"><span>Colombia</span><span class="aud-bar" aria-hidden="true"><span style="width:4.8%"></span></span><b>4.8%</b></div>
+        <div class="aud-row"><span>Perú</span><span class="aud-bar" aria-hidden="true"><span style="width:3.3%"></span></span><b>3.3%</b></div>
+      </div>
+    </div>
+
+    <p class="metrics-note mono">Datos de referencia comercial · Paneles de Instagram, TikTok y YouTube Studio, hasta el <span data-d="fecha.corte">8 dic</span> · Engagement = interacciones / vistas · Actualizado: <time datetime="2026-12" data-d="fecha.mes">diciembre 2026</time></p>
     </div>
 
     <div class="contact-block">
@@ -2102,6 +2136,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="brand-contact-wrap">
         <a href="mailto:drakydzn@gmail.com?subject=Propuesta%20de%20Colaboraci%C3%B3n" class="btn-tactile btn-gold sfx-click" data-track="cta_enviar_propuesta">
           Enviar propuesta por correo ↗
+        </a>
+        <a href="assets/media-kit-draky.pdf" class="btn-tactile btn-soft sfx-click" download="media-kit-draky.pdf" data-track="descargar_media_kit">
+          Descargar media kit (PDF)
         </a>
         <div class="contact-copy-bar">
           <span class="contact-email-val">drakydzn@gmail.com</span>
@@ -2158,7 +2195,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span class="software-label">// Soft &amp; Tools</span>
         <div class="software-tags">
           <span class="sw-badge">DaVinci Resolve Studio</span>
-          <span class="sw-badge">Adobe Photoshop</span>
+          <span class="sw-badge">Tenzen Studio</span>
           <span class="sw-badge">OBS Studio</span>
           <span class="sw-badge">Linux</span>
         </div>
@@ -2171,7 +2208,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- FOOTER -->
   <footer>
     <a href="#top" class="back-to-top mono sfx-click">↑ Volver arriba</a>
-    <p style="margin: 0; font-size: 0.76rem; color: var(--text-faint);" class="mono">&copy; 2026 Draky. Todos los derechos reservados.</p>
+    <p style="margin: 0; font-size: 0.75rem; color: var(--text-faint);" class="mono">&copy; 2026 Draky. Todos los derechos reservados.</p>
   </footer>
 
 </div>
@@ -2192,6 +2229,96 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <span class="toast-body">drakydzn@gmail.com copiado</span>
   </div>
 </div>
+
+<script>
+  /* =====================================================================
+     DATOS DE LA PÁGINA
+     Cada mes cambia solo estos números (pantallazos de Instagram, TikTok
+     y YouTube Studio). La página calcula sola el total, el engagement,
+     las barras, los seguidores, los logros y las fechas.
+     ===================================================================== */
+  const DATOS = {
+    actualizado: '2026-12-08',
+    instagram: { vistas: 1121150, interacciones: 164697, seguidores: 4306, noSeguidores: 96.6, crecimiento: 19.7 },
+    tiktok:    { vistas: 218500,  interacciones: 22805,  seguidores: 12277 },
+    youtube:   { vistas: 124800,  retencion: 88.5,       suscriptores: 2213, noSuscritos: 98.9 },
+    audiencia: {
+      instagram: { fuente: 'Instagram, últimos 30 días', edad18_24: 37.1, edad25_34: 44.0, hombres: 88.5, mujeres: 11.5, espanol: 98.6,
+                   paises: { 'Chile': 52.9, 'México': 15.4, 'Argentina': 6.3, 'Colombia': 4.8, 'Perú': 3.3 } },
+      tiktok:    { fuente: 'TikTok, últimos 28 días', edad18_24: 40.7, edad25_34: 45.1, hombres: 69, mujeres: 31,
+                   paises: { 'México': 31.8, 'Chile': 31.4, 'Argentina': 6.4, 'Colombia': 5.2, 'Perú': 4.8 } },
+      youtube:   { fuente: 'YouTube, últimos 28 días (vistas)', edad18_24: 22.0, edad25_34: 44.3, hombres: 87.2, mujeres: 12.6,
+                   paises: { 'Chile': 37.0, 'Perú': 16.9, 'México': 11.8 } }
+    }
+  };
+
+  (function renderDatos() {
+    const D = DATOS, ig = D.instagram, tt = D.tiktok, yt = D.youtube;
+    const total = ig.vistas + tt.vistas + yt.vistas;
+    const compact = n => n >= 1e6 ? { v: n / 1e6, d: 2, s: 'M' } : { v: n / 1e3, d: 1, s: 'K' };
+    const pct = v => ({ v: v, d: 1, s: '%' });
+    const ABR = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+    const MES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+    const f = D.actualizado.split('-').map(Number);
+    const vals = {
+      'total.vistas': compact(total),
+      'ig.noSeg': pct(ig.noSeguidores),
+      'ig.vistas': compact(ig.vistas), 'ig.eng': pct(ig.interacciones / ig.vistas * 100),
+      'tt.vistas': compact(tt.vistas), 'tt.eng': pct(tt.interacciones / tt.vistas * 100),
+      'yt.vistas': compact(yt.vistas), 'yt.ret': pct(yt.retencion), 'yt.noSusc': pct(yt.noSuscritos),
+      'ig.seg': compact(ig.seguidores), 'tt.seg': compact(tt.seguidores), 'yt.subs': compact(yt.suscriptores),
+      'logro.vistas': { v: Math.floor(total / 1e5) / 10, d: 1, s: 'M', p: '+' },
+      'logro.seg': { v: ig.crecimiento, d: 1, s: '%', p: '+' },
+      'logro.ret': pct(yt.retencion),
+      'fecha.corte': { t: f[2] + ' ' + ABR[f[1] - 1] },
+      'fecha.mes': { t: MES[f[1] - 1] + ' ' + f[0] }
+    };
+    document.querySelectorAll('[data-d]').forEach(el => {
+      const x = vals[el.dataset.d];
+      if (!x) return;
+      if (x.t) { el.textContent = x.t; return; }
+      el.textContent = (x.p || '') + x.v.toFixed(x.d) + x.s;
+      if (el.classList.contains('counter-num')) {
+        el.dataset.target = x.v; el.dataset.decimals = x.d; el.dataset.suffix = x.s;
+      }
+    });
+    const part = { ig: ig.vistas, tt: tt.vistas, yt: yt.vistas };
+    document.querySelectorAll('[data-bar]').forEach(el => {
+      el.style.width = (part[el.dataset.bar] / total * 100).toFixed(1) + '%';
+    });
+    const fmtP = v => (Number.isInteger(v) ? v : v.toFixed(1)) + '%';
+    function setAud(key) {
+      const x = D.audiencia[key];
+      if (!x) return;
+      document.getElementById('aud-sub').textContent = x.fuente;
+      const stats = [
+        [Math.round(x.edad18_24 + x.edad25_34) + '%', 'entre 18 y 34 años'],
+        [fmtP(x.hombres), 'hombres'],
+        x.espanol != null ? [fmtP(x.espanol), 'en español'] : [fmtP(x.mujeres), 'mujeres']
+      ];
+      document.querySelectorAll('#aud-block .aud-stat').forEach((el, i) => {
+        el.querySelector('b').textContent = stats[i][0];
+        el.querySelector('span').textContent = stats[i][1];
+      });
+      const box = document.getElementById('aud-countries');
+      box.textContent = '';
+      Object.keys(x.paises).forEach(name => {
+        const v = x.paises[name];
+        const row = document.createElement('div'); row.className = 'aud-row'; row.setAttribute('role', 'listitem');
+        const n = document.createElement('span'); n.textContent = name;
+        const bar = document.createElement('span'); bar.className = 'aud-bar'; bar.setAttribute('aria-hidden', 'true');
+        const fill = document.createElement('span'); fill.style.width = v + '%'; bar.appendChild(fill);
+        const b = document.createElement('b'); b.textContent = v.toFixed(1) + '%';
+        row.append(n, bar, b); box.appendChild(row);
+      });
+      document.querySelectorAll('.aud-tab').forEach(t => t.setAttribute('aria-pressed', String(t.dataset.aud === key)));
+    }
+    document.querySelectorAll('.aud-tab').forEach(t => t.addEventListener('click', () => setAud(t.dataset.aud)));
+    setAud('instagram');
+    const t = document.querySelector('time[data-d="fecha.mes"]');
+    if (t) t.setAttribute('datetime', D.actualizado.slice(0, 7));
+  })();
+</script>
 
 <script>
   // ---------- Pantalla de carga (boot) ----------
