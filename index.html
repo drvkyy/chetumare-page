@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Draky — Chetumare</title>
-<meta name="description" content="Draky: Gaming, tecnología, internet y cultura popular.">
+<title>Draky — Chetumare · Gaming, tecnología y cultura pop</title>
+<meta name="description" content="Draky: diseñador, creador de contenido y streamer en Twitch desde el sur de Chile. Videojuegos retro, tecnología, rarezas de internet y cultura pop.">
 
 <!-- Open Graph & Redes Sociales -->
 <meta property="og:type" content="website">
@@ -12,6 +12,8 @@
 <meta property="og:description" content="Streamer en Twitch, creador de contenido y cultura gamer. Métricas y proyectos.">
 <meta property="og:image" content="https://drvkyy.github.io/chetumare-page/assets/Imagenperfil.webp">
 <meta property="og:image:alt" content="Avatar de Draky">
+<meta property="og:image:width" content="400">
+<meta property="og:image:height" content="400">
 <meta property="og:url" content="https://drvkyy.github.io/chetumare-page/">
 <meta property="og:site_name" content="Draky">
 <meta property="og:locale" content="es_CL">
@@ -21,17 +23,18 @@
 <meta name="twitter:title" content="Draky — Gaming, tecnología y cultura pop">
 <meta name="twitter:description" content="Streamer en Twitch, creador de contenido y cultura gamer. Métricas y proyectos.">
 <meta name="twitter:image" content="https://drvkyy.github.io/chetumare-page/assets/Imagenperfil.webp">
+<meta name="twitter:image:alt" content="Avatar de Draky">
 <link rel="canonical" href="https://drvkyy.github.io/chetumare-page/">
 
 <!-- Barra de estado del navegador sincronizada con el fondo base -->
-<meta name="theme-color" content="#0F0D3A">
+<meta name="theme-color" content="#1A0F33">
+<meta name="color-scheme" content="dark">
 
 <!-- Favicon vectorial -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='25' fill='%230F0D3A'/%3E%3Cpath d='M30 42h40v16H30zm8-14h24v40H38z' fill='%23E3A23C'/%3E%3Ccircle cx='68' cy='40' r='5' fill='%239146FF'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='25' fill='%231A0F33'/%3E%3Cpath d='M30 42h40v16H30zm8-14h24v40H38z' fill='%23FFC354'/%3E%3Ccircle cx='68' cy='40' r='5' fill='%239146FF'/%3E%3C/svg%3E">
 
 <link rel="preload" as="image" href="assets/Imagenperfil.webp" fetchpriority="high">
-<link rel="dns-prefetch" href="https://i.ytimg.com">
-<link rel="dns-prefetch" href="https://tenzen.studio">
+<link rel="preconnect" href="https://i.ytimg.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
@@ -51,6 +54,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "@type": "Person",
   "name": "Draky",
   "url": "https://drvkyy.github.io/chetumare-page/",
+  "image": "https://drvkyy.github.io/chetumare-page/assets/Imagenperfil.webp",
+  "description": "Diseñador, creador de contenido y streamer en Twitch desde el sur de Chile.",
   "jobTitle": "Creador de contenido y diseñador gráfico",
   "sameAs": [
     "https://instagram.com/by.draky",
@@ -76,22 +81,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
      partículas, sin scanlines, sin cristal translúcido.
      ===================================================================== */
   :root {
-    --bg-base: #0F0D3A;      /* azul marino del fondo */
-    --stripe: #2D1D70;       /* morado de las rayas */
-    --ink: #06041A;          /* contorno oscuro */
-    --card: #151142;         /* tarjetas */
-    --card-2: #1F1858;       /* piezas dentro de las tarjetas */
-    --gold: #E3A23C;
-    --accent: #E3A23C;       /* acento único: dorado */
-    --lilac: #C9B8F0;        /* solo para la pegatina del saludo */
+    /* Misma paleta que los overlays y pantallas del stream */
+    --bg-base: #1A0F33;      /* fondo (dk-fondo) */
+    --stripe: #4A2A85;       /* rayas (dk-rayas) */
+    --ink: #06041A;          /* contorno oscuro (dk-tinta) */
+    --card: #231547;         /* tarjetas (dk-tarjeta) */
+    --card-2: #2D1B5A;       /* piezas dentro de las tarjetas */
+    --gold: #FFC354;
+    --accent: #FFC354;       /* acento único: amarillo del stream (dk-acento) */
+    --lilac: #FFD1C4;        /* pegatina del saludo: texto2 del stream */
+    --glow: 160, 120, 255;   /* brillo morado del avatar, como en las pantallas */
     --hair: rgba(255, 255, 255, 0.12);
     --ease: cubic-bezier(0.22, 1, 0.36, 1);
     --live: #53FC18;         /* verde de "listo/copiado" */
     --twitch: #9146FF;       /* morado Twitch */
     --discord: #5865F2;      /* azul Discord */
-    --text: #FFFFFF;
-    --text-muted: #D0C6F0;
-    --text-faint: #9F93D0;
+    --text: #F4F0FA;
+    --text-muted: #C9BFDD;
+    --text-faint: #9C92B8;
     --radius-shell: 20px;
     --radius-slot: 12px;
     --bd: 3px;
@@ -236,6 +243,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     flex-shrink: 0;
     background: var(--stripe);
   }
+  .hero-portrait { animation: avatar-glow 3.6s ease-in-out infinite; }
+  @keyframes avatar-glow {
+    0%, 100% { filter: drop-shadow(0 0 10px rgba(var(--glow), 0.12)); }
+    50%      { filter: drop-shadow(0 0 26px rgba(var(--glow), 0.42)); }
+  }
   .hero-portrait img {
     width: 100%;
     height: 100%;
@@ -317,7 +329,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .pbtn em {
     font-family: 'JetBrains Mono', monospace;
     font-style: normal;
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     color: var(--text-faint);
     font-variant-numeric: tabular-nums;
   }
@@ -341,9 +353,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     margin-bottom: 8px;
   }
   .live-label {
-    font-family: 'JetBrains Mono', monospace;
     font-size: 0.75rem;
-    font-weight: 700;
+    font-weight: 600;
     color: var(--text-faint);
   }
   .twitch-shell h2 {
@@ -374,7 +385,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .btn-tactile:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--ink); }
   .btn-soft { background: var(--card-2); color: var(--text); }
-  .btn-soft:hover { background: var(--stripe); }
+  .btn-soft:hover { background: #3A2470; }
   .btn-twitch { background: var(--twitch); color: #FFFFFF; }
   .btn-twitch:hover { background: #A26BFF; }
 
@@ -499,8 +510,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     position: absolute;
     top: 12px;
     left: 12px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     font-weight: 700;
     background: #FFFFFF;
     color: var(--ink);
@@ -583,7 +593,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     display: inline-flex;
     align-items: center;
     gap: 4px;
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     font-weight: 600;
     color: var(--text);
     background: var(--ink);
@@ -661,7 +671,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .vf-plat {
     display: block;
     margin-bottom: 4px;
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     font-weight: 600;
     color: var(--text-faint);
   }
@@ -689,7 +699,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     font-variant-numeric: tabular-nums;
   }
   .vf-grid span {
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     line-height: 1.25;
     color: var(--text-muted);
   }
@@ -711,7 +721,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .vf-play:active { transform: translateY(3px); box-shadow: 0 1px 0 #FFFFFF; }
   .vf-note {
     margin: 12px 0 0;
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     color: var(--text-faint);
     text-align: center;
   }
@@ -727,7 +737,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .promo-tag {
     display: block;
     margin-bottom: 4px;
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     font-weight: 600;
     color: var(--gold);
   }
@@ -740,7 +750,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   /* Quiebre visual (va sobre las rayas: lleva contorno) */
   .breather {
-    margin: 44px 0 16px;
+    margin: 48px 0 16px;
     padding: 4px 12px;
     text-align: center;
   }
@@ -814,9 +824,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     border-radius: 8px;
   }
   .spec-label {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 0.6875rem;
-    font-weight: 700;
+    font-size: 0.75rem;
+    font-weight: 600;
     color: var(--text-faint);
   }
   .spec-val {
@@ -835,16 +844,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     gap: 8px;
   }
   .software-label {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 0.6875rem;
-    font-weight: 700;
+    font-size: 0.75rem;
+    font-weight: 600;
     color: var(--text-faint);
   }
   .software-tags { display: flex; flex-wrap: wrap; gap: 8px; }
   .sw-badge {
-    font-family: 'JetBrains Mono', monospace;
     font-size: 0.75rem;
-    font-weight: 700;
+    font-weight: 600;
     padding: 4px 12px;
     background: var(--card-2);
     border: 1px solid var(--hair);
@@ -855,7 +862,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   /* Logros */
   .achievements-shell {
     margin-top: 32px;
-    padding: 24px 24px 28px;
+    padding: 24px;
     overflow: hidden;
   }
   .achievements-shell h2 {
@@ -894,7 +901,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .ach-icon-box svg { width: 18px; height: 18px; color: var(--text-muted); }
   .ach-content { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-  .ach-title-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .ach-title-row { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
   .ach-title { font-size: 0.8125rem; font-weight: 600; color: var(--text); }
   .ach-num {
     font-family: 'JetBrains Mono', monospace;
@@ -904,7 +911,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     color: var(--text);
     font-variant-numeric: tabular-nums;
   }
-  .ach-title-row { align-items: baseline; }
   .achievement-featured .ach-num { font-size: 2rem; }
   .ach-desc {
     font-size: 0.75rem;
@@ -933,13 +939,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   /* Métricas */
   .brand-shell {
-    margin-top: 28px;
-    padding-top: 28px;
+    margin-top: 32px;
+    padding-top: 32px;
     border-top: 1px solid var(--hair);
   }
   .contact-block {
-    margin-top: 28px;
-    padding-top: 28px;
+    margin-top: 32px;
+    padding-top: 32px;
     border-top: 1px solid var(--hair);
   }
   .collaborations-shell h3 {
@@ -1018,14 +1024,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .metric-stat-group em {
     font-style: normal;
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     color: var(--text-faint);
   }
   .metric-lead .metric-stat-group em { color: var(--text-muted); }
 
   .ribbon-badge {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     font-weight: 700;
     padding: 3px 8px;
     border: 2px solid var(--ink);
@@ -1044,7 +1049,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .metrics-note {
     margin: 0 0 16px;
     color: var(--text-faint);
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     line-height: 1.5;
   }
 
@@ -1055,7 +1060,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     width: 100%;
     padding: 12px;
   }
-  .btn-gold:hover { background: #EBB058; }
+  .btn-gold:hover { background: #FFD27A; }
   .hero-cta {
     width: auto;
     min-height: 44px;
@@ -1086,9 +1091,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     background: var(--card);
     border: 1px solid var(--hair);
     color: var(--text);
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 0.75rem;
-    font-weight: 700;
+    font: inherit;
+    font-size: 0.8125rem;
+    font-weight: 600;
     padding: 4px 16px;
     min-height: 44px;
     border-radius: 8px;
@@ -1101,7 +1106,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   /* Footer (va sobre las rayas: etiquetas con fondo oscuro) */
   footer {
-    margin-top: 60px;
+    margin-top: 64px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1145,7 +1150,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .section-kicker {
     display: block;
     color: var(--text-faint);
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     font-weight: 600;
   }
   .collab-grid {
@@ -1176,11 +1181,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     background: var(--card);
     border: 1px solid var(--hair);
     color: var(--text-muted);
-    font: 600 0.6875rem/1 'JetBrains Mono', monospace;
+    font-weight: 600;
+    font-size: 0.75rem;
+    line-height: 1;
   }
   .collab-icon svg { width: 18px; height: 18px; }
   .collab-item > div { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
-  .collab-item b { font-size: 0.8125rem; line-height: 1.25; }
+  .collab-item b { font-size: 0.8125rem; font-weight: 600; line-height: 1.25; }
   .collab-item > div > span { color: var(--text-muted); font-size: 0.75rem; line-height: 1.4; }
 
   /* Los hijos de los botones de video son <span>: se comportan como bloques */
@@ -1259,6 +1266,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .modal-close-btn:hover { background: var(--gold); }
 
+  #content-section { margin-top: 32px; }
+  .footer-copy { margin: 0; font-size: 0.75rem; color: var(--text-faint); }
+  .hero-bio, .brand-subtitle, .twitch-shell p, .discord-shell p, .ach-desc { text-wrap: pretty; }
+
+  /* Solo para lectores de pantalla */
+  .sr-only {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+
   /* Toast */
   .retro-toast {
     position: fixed;
@@ -1287,8 +1304,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   .toast-content { display: flex; flex-direction: column; }
   .toast-header {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     font-weight: 700;
     color: var(--accent);
   }
@@ -1312,7 +1328,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     justify-content: center;
     gap: 4px;
     width: fit-content;
-    margin: 0 auto 28px;
+    margin: 0 auto 32px;
     padding: 0 16px;
     background: var(--ink);
     border: 1px solid var(--hair);
@@ -1364,7 +1380,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     border: 2px solid rgba(255,255,255,0.5);
     color: var(--text-muted);
     font-family: 'JetBrains Mono', monospace;
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     padding: 8px 12px;
     border-radius: 8px;
     cursor: pointer;
@@ -1377,6 +1393,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition-duration: 0.01ms !important; }
     .exclaim, .exclaim:hover { transform: none; }
+    .hero-portrait { animation: none; filter: drop-shadow(0 0 18px rgba(var(--glow), 0.3)); }
     .pbtn:hover, .video-card:hover, .v-promo-cartridge:hover, .v-lead-cartridge:hover, .btn-tactile:hover { transform: none; }
   }
 
@@ -1388,7 +1405,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .setup-body { flex-direction: column; align-items: center; }
     .setup-img-wrap { width: 140px; margin-bottom: 8px; }
     .setup-list { width: 100%; }
-    .achievements-grid { grid-template-columns: 1fr; }
     .hero-cta { width: 100%; }
     .metric-row { flex-wrap: wrap; }
     .collaborations-shell { padding: 20px; }
@@ -1397,7 +1413,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .twitch-inner { max-width: 100%; }
     .twitch-accent { opacity: 0.25; right: -25px; }
     .retro-toast { left: 20px; right: 20px; bottom: 16px; }
-    .quick-nav { font-size: 0.6875rem; padding: 0 8px; gap: 2px; }
+    .quick-nav { font-size: 0.75rem; padding: 0 8px; gap: 2px; }
     .quick-nav a { padding: 12px 8px; }
   }
 
@@ -1467,32 +1483,26 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .platform-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
     .pbtn { padding: 20px 8px 18px; }
 
-    /* Fila 2: Tenzen en horizontal */
-    .tz-banner { grid-column: 1 / -1; grid-row: 2; display: flex; align-items: center; gap: 40px; padding: 20px 32px; }
-    .tz-link { flex: 1 1 auto; min-width: 0; }
-    .tz-text { flex: 1 1 auto; min-width: 0; }
-    .tz-code-row { margin-top: 0; flex: 0 0 440px; }
-
     /* Contenido */
-    #content-section { grid-column: 1 / -1; grid-row: 3; }
+    #content-section { grid-column: 1 / -1; grid-row: 2; }
     .video-grid { gap: 20px; }
     /* en escritorio la fila de abajo cabe en una sola línea: destacado 2 columnas + 1 + 1 */
     .video-grid > .v-lead-cartridge { grid-column: span 2; }
     .video-grid > .v-promo-cartridge { grid-column: span 2; grid-template-columns: 84px minmax(0, 1fr); }
 
     /* Twitch y Discord lado a lado */
-    .twitch-shell { grid-column: 1 / span 6; grid-row: 4; align-self: stretch; }
-    .discord-shell { grid-column: 7 / span 6; grid-row: 4; align-self: stretch; }
-    .breather { grid-column: 1 / -1; grid-row: 5; margin: 24px 0 8px; }
+    .twitch-shell { grid-column: 1 / span 6; grid-row: 3; align-self: stretch; }
+    .discord-shell { grid-column: 7 / span 6; grid-row: 3; align-self: stretch; }
+    .breather { grid-column: 1 / -1; grid-row: 4; margin: 24px 0 8px; }
 
     /* Logros */
-    .achievements-shell { grid-column: 1 / -1; grid-row: 6; padding: 32px; }
+    .achievements-shell { grid-column: 1 / -1; grid-row: 5; padding: 32px; }
     .achievements-grid { gap: 16px; }
 
     /* Colaboraciones: dos columnas (formatos + contacto | números) */
     .collaborations-shell {
       grid-column: 1 / -1;
-      grid-row: 7;
+      grid-row: 6;
       display: grid;
       grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       column-gap: 56px;
@@ -1508,7 +1518,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .collaborations-shell > .brand-shell { grid-column: 2; grid-row: 1 / span 6; margin: 0; padding: 0; border-top: 0; }
     .collaborations-shell > .contact-block { margin-top: 32px; padding-top: 32px; }
 
-    .setup-section { grid-column: 1 / -1; grid-row: 8; }
+    .setup-section { grid-column: 1 / -1; grid-row: 7; }
     footer { margin-top: 72px; }
   }
 
@@ -1522,7 +1532,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .case-stat:first-child b { color: var(--accent); }
   .case-stat span, .aud-stat span { font-size: 0.75rem; line-height: 1.35; color: var(--text-muted); }
   .case-note { margin: 16px 0 0; font-size: 0.75rem; line-height: 1.5; color: var(--text-faint); }
-  .aud-block { margin-top: 28px; padding-top: 28px; border-top: 1px solid var(--hair); }
+  .aud-block { margin-top: 32px; padding-top: 32px; border-top: 1px solid var(--hair); }
   .reach-callout { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 20px; margin: 0 0 20px; padding: 20px; background: var(--card-2); border: 1px solid var(--hair); border-radius: 12px; }
   .reach-callout b { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 2.5rem; line-height: 1; color: var(--accent); font-variant-numeric: tabular-nums; }
   .reach-callout p { flex: 1 1 200px; margin: 0; font-size: 0.875rem; line-height: 1.5; color: var(--text); }
@@ -1540,97 +1550,118 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .aud-bar > span { display: block; height: 100%; border-radius: inherit; background: var(--text-faint); }
   .aud-row:first-child .aud-bar > span { background: var(--gold); }
 
-  /* ---------- Banner Tenzen Studio ---------- */
-  .tz-banner {
-    position: relative;
-    margin: 0 0 32px;
-    padding: 20px 20px 16px;
-    border-radius: var(--radius-shell);
-    background: var(--stripe);
-    border: 1px solid var(--hair);
-    box-shadow: none;
-  }
-  .tz-link { display: flex; align-items: center; gap: 16px; border-radius: 14px; }
-  .tz-link:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
-
-  /* Abanico de iconos de las apps */
-  .tz-icons { display: flex; flex-shrink: 0; padding-left: 12px; }
-  .tz-icons img {
-    width: 46px; height: 46px; border-radius: 12px;
-    margin-left: -12px;
-    background: var(--card);
-    border: 3px solid var(--ink);
-    transform: rotate(var(--r, 0deg));
-    transition: transform .25s var(--ease);
-  }
-  .tz-icons img:nth-child(1) { --r: -8deg; }
-  .tz-icons img:nth-child(2) { --r: -3deg; }
-  .tz-icons img:nth-child(3) { --r:  3deg; }
-  .tz-icons img:nth-child(4) { --r:  8deg; }
-
-  .tz-text { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
-  .tz-kicker {
-    font-size: 0.75rem; font-weight: 600;
-    color: var(--gold);
-  }
-  .tz-title {
-    font-family: 'Unbounded', 'Plus Jakarta Sans', sans-serif;
-    font-size: 1rem; font-weight: 700; line-height: 1.2; color: var(--text);
-  }
-
-  .tz-rotor { display: block; font-size: 0.75rem; line-height: 1.4; color: var(--text-muted); }
-  .tz-rotor b { color: var(--gold); font-weight: 600; }
-
-  /* Fila del código */
-  .tz-code-row { display: flex; align-items: center; gap: 12px; margin-top: 16px; flex-wrap: wrap; }
-  .tz-off {
-    font-family: 'Unbounded', sans-serif; font-weight: 700; font-size: 0.875rem;
-    padding: 8px 12px; border-radius: 10px;
-    color: var(--ink); background: var(--gold);
-    border: var(--bd) solid var(--ink);
-    box-shadow: 0 4px 0 var(--ink);
-  }
-  .tz-code {
-    flex: 1 1 200px; min-width: 0; min-height: 44px;
-    display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    padding: 8px 12px 8px 16px;
-    font-size: 0.875rem; font-weight: 600; letter-spacing: .08em; color: var(--text);
-    background: var(--ink);
-    border: 2px dashed var(--gold);
-    border-radius: 10px; cursor: pointer;
-    transition: background .2s var(--ease), transform .15s ease;
-  }
-  .tz-code:hover { background: #0D0A33; }
-  .tz-code:active { transform: scale(.98); }
-  .tz-code-hint { font-size: 0.75rem; color: var(--gold); white-space: nowrap; }
-  .tz-code[data-state="copied"] { border-style: solid; border-color: var(--live); }
-  .tz-code[data-state="copied"] .tz-code-hint { color: var(--live); }
-
-  .tz-disclosure {
-    display: block;
-    margin-top: 12px;
-    font-size: 0.6875rem;
-    color: var(--text-muted);
-  }
-  @media (min-width: 1100px) {
-    .tz-banner { flex-wrap: wrap; row-gap: 4px; }
-    .tz-disclosure { flex: 0 0 100%; margin: 0; text-align: right; }
-  }
-
-
-  @media (max-width: 420px) {
-    .tz-link { gap: 12px; }
-    .tz-icons img { width: 38px; height: 38px; margin-left: -12px; }
-    .tz-title { font-size: 0.875rem; }
-  }
-
-  /* Accesibilidad: sin movimiento */
-  @media (prefers-reduced-motion: reduce) {
-    .tz-icons img { animation: none !important; }
-  }
 </style>
+<style id="linea-grafica">
+  /* ==================================================================
+     LÍNEA GRÁFICA DEL STREAM · cristal, viñeta, brillo morado,
+     destellos y sombra dura + difusa (como la app y las pantallas)
+     ================================================================== */
+  @font-face { font-family: "Adwaita Mono"; font-weight: 700; font-style: normal; font-display: swap;
+    src: url("data:font/woff2;base64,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") format("woff2"); }
+  :root {
+    --text-faint: #B4AACC;            /* más contraste sobre morado */
+    --mono: "Adwaita Mono", "JetBrains Mono", ui-monospace, monospace;
+    --sh-hard: 5px 6px 0 var(--ink);
+    --sh-soft: 0 18px 42px rgba(6, 4, 26, 0.55);
+    --glass: linear-gradient(140deg, rgba(255,255,255,.20) 0%, rgba(255,255,255,.05) 38%, rgba(169,139,232,.10) 62%, rgba(255,255,255,.13) 100%), rgba(35, 21, 71, .72);
+    --glass-edge: rgba(255, 255, 255, .38);
+  }
+  .mono, .pbtn em, .ach-num, .metric-stat-group b, .vf-total b, .vf-grid b, .spec-val, .contact-email-val { font-family: var(--mono) !important; font-weight: 700; }
+
+  /* Viñeta + brillo morado arriba */
+  body::after {
+    content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none;
+    background:
+      radial-gradient(70% 45% at 50% 8%, rgba(var(--glow), .22), transparent 70%),
+      radial-gradient(ellipse at center, transparent 45%, rgba(6, 4, 26, .78) 100%);
+  }
+  /* Destellos dorados y blancos */
+  .destellos { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+  .destellos i {
+    position: absolute; width: var(--s, 14px); height: var(--s, 14px);
+    background: var(--c, #FFC354);
+    clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+    filter: drop-shadow(0 0 6px var(--c, #FFC354));
+    opacity: 0; animation: destello var(--d, 4.5s) ease-in-out infinite; animation-delay: var(--w, 0s);
+  }
+  @keyframes destello { 0%,100% { opacity: 0; transform: scale(.4) rotate(0deg); } 45%,55% { opacity: .9; transform: scale(1) rotate(45deg); } }
+
+  /* Tarjetas grandes: cristal + contorno de tinta + sombra dura y difusa */
+  .translucent-shell {
+    background: var(--glass);
+    border: var(--bd) solid var(--ink);
+    box-shadow: inset 0 0 0 1.5px var(--glass-edge), inset 0 2px 0 rgba(255,255,255,.55), var(--sh-hard), var(--sh-soft);
+    -webkit-backdrop-filter: blur(14px) saturate(160%); backdrop-filter: blur(14px) saturate(160%);
+    isolation: isolate;
+  }
+  .translucent-shell::before {    /* reflejo de cristal */
+    content: ""; position: absolute; left: 5%; right: 35%; top: 0; height: 40%; z-index: -1; pointer-events: none;
+    border-radius: 0 0 50% 50% / 0 0 100% 100%;
+    background: linear-gradient(180deg, rgba(255,255,255,.16), rgba(255,255,255,0));
+  }
+  .hero-shell { box-shadow: inset 0 0 0 1.5px var(--glass-edge), inset 0 2px 0 rgba(255,255,255,.55), 7px 8px 0 var(--ink), 0 0 60px rgba(var(--glow), .28), var(--sh-soft); }
+  .twitch-shell { box-shadow: inset 0 5px 0 var(--twitch), inset 0 0 0 1.5px var(--glass-edge), var(--sh-hard), var(--sh-soft); }
+  .discord-shell { box-shadow: inset 0 5px 0 var(--discord), inset 0 0 0 1.5px var(--glass-edge), var(--sh-hard), var(--sh-soft); }
+
+  /* Piezas chicas: pastillas de cristal */
+  .pbtn, .v-promo-cartridge, .v-lead-cartridge, .video-card, .achievement-card, .collab-item, .metric-row, .spec-slot {
+    background: var(--glass);
+    border: 2px solid var(--ink);
+    box-shadow: inset 0 0 0 1px var(--glass-edge), inset 0 1.5px 0 rgba(255,255,255,.5), 3px 4px 0 var(--ink), 0 10px 24px rgba(6,4,26,.4);
+  }
+  .pbtn { border-radius: 999px; padding: 10px 8px; transition: transform .15s var(--ease), box-shadow .15s ease; }
+  .pbtn:hover, .v-promo-cartridge:hover, .v-lead-cartridge:hover, .video-card:hover, .collab-item:hover {
+    transform: translateY(-2px); border-color: var(--ink);
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.6), inset 0 1.5px 0 rgba(255,255,255,.6), 4px 6px 0 var(--ink), 0 0 22px rgba(var(--glow), .45);
+  }
+  .pbtn:hover { background: var(--glass); }
+  .video-card.video-promo, .video-card.video-promo:hover { border-color: var(--ink); box-shadow: inset 0 0 0 2px var(--gold), 3px 4px 0 var(--ink), 0 0 24px rgba(255,195,84,.35); }
+  .metric-lead { background: linear-gradient(140deg, rgba(255,255,255,.18), rgba(255,255,255,.04) 45%), var(--stripe); }
+  .sw-badge, .live-label, .section-kicker, .vf-chip {
+    border-radius: 999px;
+    background: linear-gradient(140deg, rgba(255,255,255,.22), rgba(255,255,255,.06)), rgba(31,18,64,.6);
+    border: 1.5px solid rgba(255,255,255,.4);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.55);
+  }
+  .live-label { display: inline-block; padding: 3px 10px; color: var(--text); }
+
+  /* Títulos: Unbounded con sombra dura + difusa */
+  h1.name { text-shadow: 0 4px 0 var(--ink), 0 0 28px rgba(var(--glow), .55); }
+  h2.section-heading { text-shadow: var(--outline), 3px 5px 0 var(--ink), 0 0 22px rgba(var(--glow), .5); }
+  h2.section-heading::before {
+    content: ""; width: 14px; height: 14px; flex-shrink: 0; background: var(--gold);
+    clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+    filter: drop-shadow(0 0 5px var(--gold));
+  }
+  .exclaim { box-shadow: 3px 4px 0 var(--ink), 0 0 18px rgba(255, 209, 196, .35); }
+
+  /* Botones: sombra dura + brillo */
+  .btn-tactile { box-shadow: 3px 4px 0 var(--ink), 0 8px 20px rgba(6,4,26,.35); }
+  .btn-tactile:active { transform: translate(2px, 3px); box-shadow: 1px 1px 0 var(--ink); }
+  .btn-gold { box-shadow: 3px 4px 0 var(--ink), 0 0 22px rgba(255,195,84,.4); }
+
+  /* Avatar con brillo morado más presente */
+  @keyframes avatar-glow {
+    0%, 100% { filter: drop-shadow(0 0 12px rgba(var(--glow), .25)); }
+    50%      { filter: drop-shadow(0 0 32px rgba(var(--glow), .6)); }
+  }
+
+  /* Móvil */
+  @media (max-width: 520px) {
+    .wrap { padding-left: 16px; padding-right: 16px; }
+    .platform-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .pbtn { flex-direction: row; justify-content: center; gap: 8px; padding: 12px; }
+    .pbtn span { font-size: .8125rem; }
+    .twitch-inner { max-width: 100%; padding-right: 90px; }
+    .twitch-accent { width: 100px; }
+    .translucent-shell { box-shadow: inset 0 0 0 1.5px var(--glass-edge), inset 0 2px 0 rgba(255,255,255,.5), 4px 5px 0 var(--ink), 0 12px 28px rgba(6,4,26,.5); }
+  }
+  @media (prefers-reduced-motion: reduce) { .destellos i, .hero-portrait { animation: none !important; } .destellos i { opacity: .6; } }
+</style>
+
 </head>
 <body>
+<div class="destellos" aria-hidden="true"><i style="left:8%;top:12%;--s:16px;--c:#FFC354;--w:0s;--d:5s"></i><i style="left:88%;top:18%;--s:12px;--c:#FFFFFF;--w:1.2s;--d:4.2s"></i><i style="left:14%;top:62%;--s:10px;--c:#FFFFFF;--w:2.1s;--d:4.8s"></i><i style="left:92%;top:70%;--s:18px;--c:#FFC354;--w:0.6s;--d:5.6s"></i><i style="left:50%;top:90%;--s:11px;--c:#FFC354;--w:3s;--d:4.4s"></i><i style="left:72%;top:42%;--s:9px;--c:#FFFFFF;--w:1.8s;--d:3.9s"></i><i style="left:30%;top:34%;--s:8px;--c:#FFC354;--w:2.6s;--d:5.2s"></i></div>
 
 <!-- PANTALLA DE CARGA ESTILO TERMINAL -->
 <div id="boot-screen" class="boot-screen">
@@ -1655,83 +1686,55 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <main id="main-content" tabindex="-1">
 
   <!-- HERO -->
-  <div class="translucent-shell hero-shell">
+  <header class="translucent-shell hero-shell">
     <div class="hero-top">
       <div class="hero-text">
         <h1 class="name">Draky</h1>
         <span class="exclaim">¡Chetumare!</span>
       </div>
       <div class="hero-portrait">
-        <img src="assets/Imagenperfil.webp" alt="Avatar de Draky" fetchpriority="high">
+        <img src="assets/Imagenperfil.webp" alt="Avatar de Draky" width="400" height="400" fetchpriority="high">
       </div>
     </div>
     <p class="hero-bio">Diseñador, creador de contenido y <em>streamer en Twitch</em> desde el sur de Chile. Exploro videojuegos retro, tecnología, rarezas de internet y cultura pop con un toque de humor y edición al detalle.</p>
     <a class="btn-tactile btn-gold hero-cta sfx-click" href="#collab-section" data-track="cta_trabajemos_juntos">Trabajemos juntos</a>
     <div class="scroll-hint" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
     </div>
-  </div>
+  </header>
 
   <!-- NAV RÁPIDA -->
-  <nav class="quick-nav mono" aria-label="Navegación rápida">
+  <nav class="quick-nav" aria-label="Navegación rápida">
     <a href="#content-section" class="sfx-click">Contenido</a>
-    <span class="quick-nav-sep">·</span>
+    <span class="quick-nav-sep" aria-hidden="true">·</span>
     <a href="#twitch-section" class="sfx-click">Twitch</a>
-    <span class="quick-nav-sep">·</span>
+    <span class="quick-nav-sep" aria-hidden="true">·</span>
     <a href="#collab-section" class="sfx-click">Colaborar</a>
   </nav>
 
-  <!-- BANNER TENZEN STUDIO -->
-  <aside class="tz-banner reveal" aria-label="Promoción de Tenzen Studio">
-    <a class="tz-link sfx-click" href="https://anglit-ai.lemonsqueezy.com?aff=zvlvLP" target="_blank" rel="noopener sponsored"
-       data-track="tenzen_banner" data-track-label="link">
-      <span class="tz-icons" aria-hidden="true">
-        <img src="https://tenzen.studio/assets/brand/apps/photon.webp"  alt="" width="46" height="46" loading="lazy" decoding="async">
-        <img src="https://tenzen.studio/assets/brand/apps/light.webp"   alt="" width="46" height="46" loading="lazy" decoding="async">
-        <img src="https://tenzen.studio/assets/brand/apps/vector.webp"  alt="" width="46" height="46" loading="lazy" decoding="async">
-        <img src="https://tenzen.studio/assets/brand/apps/capture.webp" alt="" width="46" height="46" loading="lazy" decoding="async">
-      </span>
-      <span class="tz-text">
-        <span class="tz-kicker mono">Lo que uso · Tenzen Studio</span>
-        <strong class="tz-title">Software creativo sin suscripción</strong>
-        <span class="tz-rotor mono"><b>Photon</b> gratis · <b>Light</b>, <b>Vector</b> y <b>Capture</b> $59 c/u, pago único</span>
-      </span>
-    </a>
-
-    <div class="tz-code-row">
-      <span class="tz-off">-20%</span>
-      <button type="button" class="tz-code mono" id="tz-code-btn" data-code="DRAKYFRIENDS"
-              data-track="tenzen_code_copy" aria-label="Copiar código de descuento DRAKYFRIENDS">
-        <span>DRAKYFRIENDS</span>
-        <span class="tz-code-hint" id="tz-code-hint">Copiar</span>
-      </button>
-    </div>
-    <small class="tz-disclosure">Enlace de afiliado: si compras con el link o el código, recibo una comisión</small>
-  </aside>
-
   <!-- PLATAFORMAS -->
-  <section aria-label="Plataformas" class="reveal platforms-section">
-    <h2 class="section-heading">
+  <section aria-labelledby="platforms-title" class="reveal platforms-section">
+    <h2 class="section-heading" id="platforms-title">
       <span>Encuéntrame por acá</span>
     </h2>
     <div class="platform-grid">
       <a class="pbtn pbtn-ig sfx-click" data-track="red_social" data-track-label="ig" href="https://instagram.com/by.draky" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
         <span>Instagram</span>
         <em data-d="ig.seg">4.3K</em>
       </a>
       <a class="pbtn pbtn-tt sfx-click" data-track="red_social" data-track-label="tt" href="https://tiktok.com/@by.draky" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 4v9.5a3.5 3.5 0 1 1-3-3.46"/><path d="M14 4c.6 2.3 2.2 3.7 4.5 4"/></svg>
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 4v9.5a3.5 3.5 0 1 1-3-3.46"/><path d="M14 4c.6 2.3 2.2 3.7 4.5 4"/></svg>
         <span>TikTok</span>
         <em data-d="tt.seg">12.3K</em>
       </a>
       <a class="pbtn pbtn-yt sfx-click" data-track="red_social" data-track-label="yt" href="https://youtube.com/@bydraky" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5.5" width="18" height="13" rx="4"/><path d="M10.5 9.5l5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg>
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5.5" width="18" height="13" rx="4"/><path d="M10.5 9.5l5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg>
         <span>YouTube</span>
         <em data-d="yt.subs">2.2K</em>
       </a>
       <a class="pbtn pbtn-twitch sfx-click" data-track="red_social" data-track-label="twitch" href="https://twitch.tv/MrDraky" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"/></svg>
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"/></svg>
         <span>Twitch</span>
         <em>Directos</em>
       </a>
@@ -1739,46 +1742,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <!-- CONTENIDO DESTACADO CON MODAL -->
-  <section style="margin-top: 28px;" aria-label="Contenido destacado" id="content-section" class="reveal">
+  <section aria-labelledby="content-title" id="content-section" class="reveal">
     <div class="content-heading-row">
-      <h2 class="section-heading section-heading-lead">Lo último</h2>
+      <h2 class="section-heading section-heading-lead" id="content-title">Lo último</h2>
     </div>
     <div class="video-grid">
 
       <!-- Últimos videos (más reciente primero) -->
       <button type="button" class="video-card video-trigger" onclick="openVideoModal('BtRqcC_4Xoo')" data-track="video" data-track-label="BtRqcC_4Xoo" aria-label="Reproducir: ConchetuFight salió en las noticias, ¿y los juegos chilenos de verdad?">
         <span class="v-badge">Nuevo</span>
-        <img src="assets/CONCHETUFIGHT.webp" alt="" loading="lazy" decoding="async">
+        <img src="assets/CONCHETUFIGHT.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
         <span class="video-label">ConchetuFight salió en las noticias, ¿y los juegos chilenos de verdad?</span>
       </button>
 
       <button type="button" class="video-card video-trigger" onclick="openVideoModal('Kp3mor7iDwg')" data-track="video" data-track-label="Kp3mor7iDwg" aria-label="Reproducir: Bad Ice Cream vuelve y Nitrome admite su error">
         <span class="v-badge">Nuevo</span>
-        <img src="assets/bad%20ice%20cream.webp" alt="" loading="lazy" decoding="async">
+        <img src="assets/bad%20ice%20cream.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
         <span class="video-label">Bad Ice Cream vuelve y Nitrome admite su error 🍦</span>
       </button>
 
       <!-- Destacado vertical: Herobrine (el más visto, TOP) con tarjeta de stats -->
       <div class="video-card video-card-feature video-feature">
         <span class="v-badge">Top</span>
-        <span class="vf-chip mono" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>
+        <span class="vf-chip" aria-hidden="true">
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>
           Stats
         </span>
-        <img src="assets/HEROBRINE.webp" alt="" loading="lazy" decoding="async">
+        <img src="assets/HEROBRINE.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
         <span class="video-label">Creaste a Herobrine sin saberlo</span>
 
         <button type="button" class="vf-toggle" aria-expanded="false" aria-controls="herobrine-stats" aria-label="Ver estadísticas de: Creaste a Herobrine sin saberlo" onclick="toggleFeatureStats(this)" data-track="video_stats_toggle" data-track-label="uCM87ZbrvJ0"></button>
 
         <div class="vf-panel" id="herobrine-stats" role="group" aria-label="Estadísticas del video Herobrine">
           <div class="vf-head">
-            <span class="section-kicker mono">Stats · Herobrine</span>
+            <span class="section-kicker">Stats · Herobrine</span>
             <button type="button" class="vf-close" onclick="closeFeatureStats(this)" aria-label="Cerrar estadísticas">&times;</button>
           </div>
           <p class="vf-total"><b>596K</b> vistas entre las 3 plataformas</p>
 
           <div class="vf-group">
-            <span class="vf-plat mono">Instagram</span>
+            <span class="vf-plat">Instagram</span>
             <div class="vf-grid">
               <div><b>378.5K</b><span>vistas</span></div>
               <div><b>42.4K</b><span>me gusta</span></div>
@@ -1788,7 +1791,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
 
           <div class="vf-group">
-            <span class="vf-plat mono">YouTube Shorts</span>
+            <span class="vf-plat">YouTube Shorts</span>
             <div class="vf-grid">
               <div><b>30.1K</b><span>vistas</span></div>
               <div><b>85.1%</b><span>retención prom.</span></div>
@@ -1798,7 +1801,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
 
           <div class="vf-group">
-            <span class="vf-plat mono">TikTok</span>
+            <span class="vf-plat">TikTok</span>
             <div class="vf-grid">
               <div><b>187.8K</b><span>vistas</span></div>
               <div><b>20K</b><span>me gusta</span></div>
@@ -1808,31 +1811,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
 
           <button type="button" class="vf-play" onclick="openVideoModal('uCM87ZbrvJ0')" data-track="video" data-track-label="uCM87ZbrvJ0" aria-label="Reproducir: Creaste a Herobrine sin saberlo">&#9654; Reproducir video</button>
-          <p class="vf-note mono">Datos al 18 oct 2026 · vistas de YouTube al 29 oct</p>
+          <p class="vf-note">Datos al 18 oct 2026 · vistas de YouTube al 29 oct</p>
         </div>
       </div>
 
       <!-- Promo: Dead as Disco con tarjeta de stats -->
       <div class="video-card video-card-feature video-feature video-promo">
         <span class="v-badge v-badge-promo">Promo</span>
-        <span class="vf-chip mono" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>
+        <span class="vf-chip" aria-hidden="true">
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>
           Stats
         </span>
-        <img src="https://i.ytimg.com/vi/YhPULgAOIEs/hqdefault.jpg" alt="" loading="lazy" decoding="async">
-        <span class="video-label"><span class="promo-tag mono">Dead as Disco · Promo</span>Peliemo suavemente 💀</span>
+        <img src="https://i.ytimg.com/vi/YhPULgAOIEs/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+        <span class="video-label"><span class="promo-tag">Dead as Disco · Promo</span>Peliemo suavemente 💀</span>
 
         <button type="button" class="vf-toggle" aria-expanded="false" aria-controls="dad-stats" aria-label="Ver estadísticas de: Peliemo suavemente, promo de Dead as Disco" onclick="toggleFeatureStats(this)" data-track="video_stats_toggle" data-track-label="YhPULgAOIEs"></button>
 
         <div class="vf-panel" id="dad-stats" role="group" aria-label="Estadísticas de la promo Dead as Disco">
           <div class="vf-head">
-            <span class="section-kicker mono">Stats · Dead as Disco</span>
+            <span class="section-kicker">Stats · Dead as Disco</span>
             <button type="button" class="vf-close" onclick="closeFeatureStats(this)" aria-label="Cerrar estadísticas">&times;</button>
           </div>
           <p class="vf-total"><b>278K</b> vistas en Instagram</p>
 
           <div class="vf-group">
-            <span class="vf-plat mono">Origen de las vistas</span>
+            <span class="vf-plat">Origen de las vistas</span>
             <div class="vf-grid">
               <div><b>273.4K</b><span>de anuncios</span></div>
               <div><b>3.8K</b><span>orgánicas</span></div>
@@ -1842,7 +1845,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
 
           <div class="vf-group">
-            <span class="vf-plat mono">Interacciones</span>
+            <span class="vf-plat">Interacciones</span>
             <div class="vf-grid">
               <div><b>2.7K</b><span>me gusta</span></div>
               <div><b>421</b><span>guardados</span></div>
@@ -1852,7 +1855,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
 
           <div class="vf-group">
-            <span class="vf-plat mono">Rendimiento</span>
+            <span class="vf-plat">Rendimiento</span>
             <div class="vf-grid">
               <div><b>57.1%</b><span>retención</span></div>
               <div><b>13K</b><span>toques al enlace</span></div>
@@ -1862,14 +1865,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
 
           <button type="button" class="vf-play" onclick="openVideoModal('ig:DeGFiNTAH6w')" data-track="video" data-track-label="ig_DeGFiNTAH6w" aria-label="Reproducir: Peliemo SUAVEMENTE">&#9654; Reproducir video</button>
-          <p class="vf-note mono">Instagram (incluye anuncios) · publicado el 4 oct</p>
+          <p class="vf-note">Instagram (incluye anuncios) · publicado el 4 oct</p>
         </div>
       </div>
 
       <!-- Adobe: formato ancho -->
       <button type="button" class="v-lead-cartridge video-trigger" onclick="openVideoModal('8t7EFloFn7A')" data-track="video" data-track-label="8t7EFloFn7A" aria-label="Reproducir: Una persona está a punto de enterrar a Adobe">
         <span class="v-lead-thumb">
-          <img src="https://i.ytimg.com/vi/8t7EFloFn7A/hqdefault.jpg" alt="" loading="lazy" decoding="async">
+          <img src="https://i.ytimg.com/vi/8t7EFloFn7A/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
         </span>
         <span class="v-lead-details">
           <span class="v-lead-title">Una persona está a punto de enterrar a Adobe 💀</span>
@@ -1879,7 +1882,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <!-- Bodycam, formato horizontal -->
       <button type="button" class="v-promo-cartridge video-trigger" onclick="openVideoModal('KvYZ5nXEDJU')" data-track="video" data-track-label="KvYZ5nXEDJU" aria-label="Reproducir: ¿Por qué BODYCAM parece real?">
         <span class="v-promo-thumb">
-          <img src="assets/bodycam.webp" alt="" loading="lazy" decoding="async">
+          <img src="assets/bodycam.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
         </span>
         <span class="v-promo-details">
           <span class="v-promo-title">¿Por qué BODYCAM parece real? (Te está engañando)</span>
@@ -1890,40 +1893,40 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <!-- TWITCH EN VIVO -->
-  <section class="translucent-shell twitch-shell reveal" aria-label="Twitch en vivo" id="twitch-section">
-    <div class="twitch-accent">
-      <img src="assets/Drakyhablando.webp" alt="" loading="lazy" decoding="async">
+  <section class="translucent-shell twitch-shell reveal" aria-labelledby="twitch-title" id="twitch-section">
+    <div class="twitch-accent" aria-hidden="true">
+      <img src="assets/Drakyhablando.webp" alt="" width="375" height="500" loading="lazy" decoding="async">
     </div>
     <div class="twitch-inner">
       <div class="live-row">
         <span class="live-label">Streams sin horario fijo</span>
       </div>
-      <h2>Ven a verme en Stream</h2>
+      <h2 id="twitch-title">Ven a verme en Stream</h2>
       <p>Streameo seguido, juguemos algo y aprovecha de conversar conmigo.</p>
       <a class="btn-tactile btn-twitch sfx-click" data-track="red_social" data-track-label="twitch" href="https://twitch.tv/MrDraky" target="_blank" rel="noopener">Ver canal en Twitch</a>
     </div>
   </section>
 
   <!-- DISCORD -->
-  <section class="translucent-shell discord-shell reveal" aria-label="Comunidad en Discord" id="discord-section">
-        <div class="discord-inner">
+  <section class="translucent-shell discord-shell reveal" aria-labelledby="discord-title" id="discord-section">
+    <div class="discord-inner">
       <div class="live-row">
         <span class="live-label">Comunidad</span>
       </div>
-      <h2>Únete a Drakulones</h2>
+      <h2 id="discord-title">Únete a Drakulones</h2>
       <p>Nuestra wonita comunidad. Pásate a conversar y compartir con el resto de los Drakulones.</p>
       <a class="btn-tactile btn-discord sfx-click" data-track="red_social" data-track-label="discord" href="https://discord.gg/PCTpK4Z5n" target="_blank" rel="noopener">Unirme al Discord</a>
     </div>
   </section>
 
   <!-- QUIEBRE VISUAL -->
-  <section class="breather reveal">
+  <div class="breather reveal">
     <p>Desde ports imposibles hasta teorías raras de internet —<br><span>sigo encontrando historias que vale la pena contar.</span></p>
-  </section>
+  </div>
 
   <!-- LOGROS DESBLOQUEADOS -->
-  <section class="translucent-shell achievements-shell reveal" aria-label="Logros y reconocimientos">
-    <h2>
+  <section class="translucent-shell achievements-shell reveal" aria-labelledby="ach-title">
+    <h2 id="ach-title">
       <span>Logros desbloqueados</span>
     </h2>
 
@@ -1931,7 +1934,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <!-- Logro 1 (destacado): Vistas del mes -->
       <div class="achievement-card achievement-featured">
         <div class="ach-icon-box">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 12s4-7 10.5-7 10.5 7 10.5 7-4 7-10.5 7-10.5-7-10.5-7z"/><circle cx="12" cy="12" r="3"/></svg>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 12s4-7 10.5-7 10.5 7 10.5 7-4 7-10.5 7-10.5-7-10.5-7z"/><circle cx="12" cy="12" r="3"/></svg>
         </div>
         <div class="ach-content">
           <div class="ach-title-row">
@@ -1944,7 +1947,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <!-- Logro 2: Crecimiento en Instagram -->
       <div class="achievement-card">
         <div class="ach-icon-box">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
         </div>
         <div class="ach-content">
           <div class="ach-title-row">
@@ -1957,7 +1960,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <!-- Logro 3: Retención en Shorts -->
       <div class="achievement-card">
         <div class="ach-icon-box">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.3l5 3.7-5 3.7V8.3z" fill="currentColor" stroke="none"/></svg>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.3l5 3.7-5 3.7V8.3z" fill="currentColor" stroke="none"/></svg>
         </div>
         <div class="ach-content">
           <div class="ach-title-row">
@@ -1970,7 +1973,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <!-- Logro 4: Producción Propia -->
       <div class="achievement-card">
         <div class="ach-icon-box">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.8 2.8-2-2 2.8-2.8z"/></svg>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.8 2.8-2-2 2.8-2.8z"/></svg>
         </div>
         <div class="ach-content">
           <div class="ach-title-row">
@@ -1983,43 +1986,43 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <!-- COLABORACIONES + MÉTRICAS + CONTACTO (un solo recorrido) -->
-  <section class="translucent-shell collaborations-shell reveal" aria-label="Colaboraciones" id="collab-section">
+  <section class="translucent-shell collaborations-shell reveal" aria-labelledby="collab-title" id="collab-section">
     <div class="collab-heading">
       <div>
-        <span class="section-kicker mono">Collab / open</span>
-        <h2>¿Qué podemos hacer juntos?</h2>
+        <span class="section-kicker">Collab / open</span>
+        <h2 id="collab-title">¿Qué podemos hacer juntos?</h2>
       </div>
     </div>
     <p class="brand-subtitle">Contenido pensado para gaming, tecnología y cultura pop, con foco en edición, humor y una identidad visual propia</p>
 
     <div class="collab-grid">
       <div class="collab-item">
-        <span class="collab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 10l3 2-3 2z" fill="currentColor" stroke="none"/></svg></span>
+        <span class="collab-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 10l3 2-3 2z" fill="currentColor" stroke="none"/></svg></span>
         <div><b>Shorts &amp; Reels</b><span>Contenido vertical para TikTok, Instagram y YouTube</span></div>
       </div>
       <div class="collab-item">
-        <span class="collab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg></span>
+        <span class="collab-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg></span>
         <div><b>Reviews &amp; cobertura</b><span>Videojuegos, productos, actualizaciones y primeras impresiones</span></div>
       </div>
       <div class="collab-item">
-        <span class="collab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 7.8a6 6 0 0 1 0 8.4M4.9 4.9a10 10 0 0 0 0 14.2M19.1 4.9a10 10 0 0 1 0 14.2"/></svg></span>
+        <span class="collab-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 7.8a6 6 0 0 1 0 8.4M4.9 4.9a10 10 0 0 0 0 14.2M19.1 4.9a10 10 0 0 1 0 14.2"/></svg></span>
         <div><b>Streaming</b><span>Integraciones, menciones y contenido alrededor de directos</span></div>
       </div>
       <div class="collab-item">
-        <span class="collab-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11a2.1 2.1 0 0 0-3-3L5 16l-1 4z"/><path d="M14 7l3 3"/></svg></span>
+        <span class="collab-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11a2.1 2.1 0 0 0-3-3L5 16l-1 4z"/><path d="M14 7l3 3"/></svg></span>
         <div><b>Diseño &amp; edición</b><span>Piezas gráficas y edición audiovisual para proyectos concretos</span></div>
       </div>
     </div>
 
     <div class="case-block">
-      <span class="section-kicker mono">Caso · Dead as Disco</span>
+      <span class="section-kicker">Caso · Dead as Disco</span>
       <h3>Promo en Instagram con anuncios</h3>
       <div class="case-grid">
         <div class="case-stat"><b>13K</b><span>toques al enlace</span></div>
         <div class="case-stat"><b>278K</b><span>vistas, 216K de alcance</span></div>
         <div class="case-stat"><b>57.1%</b><span>retención</span></div>
       </div>
-      <p class="case-note mono">Reel publicado el 4 oct 2026 · 273.4K de las 278K vistas vinieron de anuncios</p>
+      <p class="case-note">Reel publicado el 4 oct 2026 · 273.4K de las 278K vistas vinieron de anuncios</p>
     </div>
 
     <div class="brand-shell" id="metrics-section" role="group" aria-labelledby="metrics-title">
@@ -2035,7 +2038,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <!-- Impacto Total -->
       <div class="metric-row metric-lead">
         <div class="metric-platform">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
           <span>Impacto total</span>
         </div>
         <div class="metric-stats">
@@ -2051,7 +2054,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <!-- Instagram -->
       <div class="metric-row">
         <div class="metric-platform">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
           <span>Instagram</span>
         </div>
         <div class="metric-stats">
@@ -2070,7 +2073,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <!-- TikTok -->
       <div class="metric-row">
         <div class="metric-platform">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 4v9.5a3.5 3.5 0 1 1-3-3.46"/><path d="M14 4c.6 2.3 2.2 3.7 4.5 4"/></svg>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 4v9.5a3.5 3.5 0 1 1-3-3.46"/><path d="M14 4c.6 2.3 2.2 3.7 4.5 4"/></svg>
           <span>TikTok</span>
         </div>
         <div class="metric-stats">
@@ -2089,7 +2092,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <!-- YouTube Shorts -->
       <div class="metric-row">
         <div class="metric-platform">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5.5" width="18" height="13" rx="4"/><path d="M10.5 9.5l5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg>
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5.5" width="18" height="13" rx="4"/><path d="M10.5 9.5l5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg>
           <span>Shorts</span>
         </div>
         <div class="metric-stats">
@@ -2120,15 +2123,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="aud-stat"><b>98.6%</b><span>en español</span></div>
       </div>
       <div class="aud-countries" id="aud-countries" role="list" aria-label="Países de la audiencia">
-        <div class="aud-row"><span>Chile</span><span class="aud-bar" aria-hidden="true"><span style="width:52.9%"></span></span><b>52.9%</b></div>
-        <div class="aud-row"><span>México</span><span class="aud-bar" aria-hidden="true"><span style="width:15.4%"></span></span><b>15.4%</b></div>
-        <div class="aud-row"><span>Argentina</span><span class="aud-bar" aria-hidden="true"><span style="width:6.3%"></span></span><b>6.3%</b></div>
-        <div class="aud-row"><span>Colombia</span><span class="aud-bar" aria-hidden="true"><span style="width:4.8%"></span></span><b>4.8%</b></div>
-        <div class="aud-row"><span>Perú</span><span class="aud-bar" aria-hidden="true"><span style="width:3.3%"></span></span><b>3.3%</b></div>
+        <div class="aud-row" role="listitem"><span>Chile</span><span class="aud-bar" aria-hidden="true"><span style="width:52.9%"></span></span><b>52.9%</b></div>
+        <div class="aud-row" role="listitem"><span>México</span><span class="aud-bar" aria-hidden="true"><span style="width:15.4%"></span></span><b>15.4%</b></div>
+        <div class="aud-row" role="listitem"><span>Argentina</span><span class="aud-bar" aria-hidden="true"><span style="width:6.3%"></span></span><b>6.3%</b></div>
+        <div class="aud-row" role="listitem"><span>Colombia</span><span class="aud-bar" aria-hidden="true"><span style="width:4.8%"></span></span><b>4.8%</b></div>
+        <div class="aud-row" role="listitem"><span>Perú</span><span class="aud-bar" aria-hidden="true"><span style="width:3.3%"></span></span><b>3.3%</b></div>
       </div>
     </div>
 
-    <p class="metrics-note mono">Datos de referencia comercial · Paneles de Instagram, TikTok y YouTube Studio, hasta el <span data-d="fecha.corte">8 dic</span> · Engagement = interacciones / vistas · Actualizado: <time datetime="2026-12" data-d="fecha.mes">diciembre 2026</time></p>
+    <p class="metrics-note">Datos de referencia comercial · Paneles de Instagram, TikTok y YouTube Studio, hasta el <span data-d="fecha.corte">8 dic</span> · Engagement = interacciones / vistas · Actualizado: <time datetime="2026-12" data-d="fecha.mes">diciembre 2026</time></p>
     </div>
 
     <div class="contact-block">
@@ -2142,26 +2145,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
         <div class="contact-copy-bar">
           <span class="contact-email-val">drakydzn@gmail.com</span>
-          <button class="copy-btn" id="copy-btn" onclick="copyEmail()" data-track="copiar_correo">Copiar correo</button>
+          <button type="button" class="copy-btn" id="copy-btn" onclick="copyEmail()" data-track="copiar_correo">Copiar correo</button>
         </div>
       </div>
     </div>
   </section>
 
   <!-- LA DRAKYMACHINE -->
-  <section aria-label="La DrakyMachine" class="reveal setup-section">
+  <section aria-labelledby="setup-title" class="reveal setup-section">
     <details class="translucent-shell setup-shell" id="setup-details">
       <summary class="setup-summary sfx-click">
         <div class="setup-summary-left">
-          <h2>La DrakyMachine</h2>
+          <h2 id="setup-title">La DrakyMachine</h2>
         </div>
-        <svg class="setup-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <svg aria-hidden="true" focusable="false" class="setup-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
           <polyline points="6 9 12 15 18 9"></polyline>
         </svg>
       </summary>
       <div class="setup-body">
         <div class="setup-img-wrap">
-          <img src="assets/smart.webp" alt="CoolerMaster MasterBox K501L Setup" loading="lazy" decoding="async">
+          <img src="assets/smart.webp" alt="PC de Draky en un gabinete CoolerMaster MasterBox K501L" width="480" height="480" loading="lazy" decoding="async">
         </div>
         <div class="setup-list">
           <div class="spec-slot">
@@ -2192,7 +2195,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <!-- Software Stack Minimal -->
       <div class="software-row">
-        <span class="software-label">// Soft &amp; Tools</span>
+        <span class="software-label">Soft &amp; Tools</span>
         <div class="software-tags">
           <span class="sw-badge">DaVinci Resolve Studio</span>
           <span class="sw-badge">Tenzen Studio</span>
@@ -2207,8 +2210,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <!-- FOOTER -->
   <footer>
-    <a href="#top" class="back-to-top mono sfx-click">↑ Volver arriba</a>
-    <p style="margin: 0; font-size: 0.75rem; color: var(--text-faint);" class="mono">&copy; 2026 Draky. Todos los derechos reservados.</p>
+    <a href="#top" class="back-to-top sfx-click">↑ Volver arriba</a>
+    <p class="footer-copy">&copy; 2026 Draky. Todos los derechos reservados.</p>
   </footer>
 
 </div>
@@ -2216,13 +2219,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- REPRODUCTOR DE VIDEO MODAL -->
 <div class="video-modal-backdrop" id="video-modal" onclick="handleModalBackdropClick(event)">
   <div class="video-modal-shell" role="dialog" aria-modal="true" aria-label="Reproductor de video">
-    <button class="modal-close-btn" id="modal-close-btn" onclick="closeVideoModal()" aria-label="Cerrar video">&times;</button>
+    <button type="button" class="modal-close-btn" id="modal-close-btn" onclick="closeVideoModal()" aria-label="Cerrar video">&times;</button>
     <iframe id="video-iframe" title="Reproductor de video destacado" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
   </div>
 </div>
 
+<!-- Aviso para lectores de pantalla (copiado, etc.) -->
+<div class="sr-only" id="sr-status" role="status" aria-live="polite"></div>
+
 <!-- TOAST RETRO MEMORY CARD -->
-<div class="retro-toast" id="retro-toast">
+<div class="retro-toast" id="retro-toast" aria-hidden="true">
   <span class="toast-led"></span>
   <div class="toast-content">
     <span class="toast-header">Slot 1 // memory card</span>
@@ -2338,7 +2344,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     document.body.style.overflow = 'hidden';
 
+    let finished = false;
     function finishBoot() {
+      if (finished) return;
+      finished = true;
+      document.removeEventListener('keydown', skipBootKey);
       boot.classList.add('boot-hide');
       try { localStorage.setItem('draky-booted', '1'); } catch (e) {}
       document.body.style.overflow = '';
@@ -2353,10 +2363,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       clearTimeout(autoTimer);
       finishBoot();
     });
-    document.addEventListener('keydown', function skipBootKey() {
+    function skipBootKey() {
       clearTimeout(autoTimer);
       finishBoot();
-    }, { once: true });
+    }
+    document.addEventListener('keydown', skipBootKey);
   })();
 
   // ---------- Aparición de secciones al hacer scroll ----------
@@ -2453,11 +2464,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   // ---------- Toast y Copia de Correo con Fallback ----------
   let toastTimer = null;
 
+  // Mensaje corto para lectores de pantalla
+  function announce(msg) {
+    const live = document.getElementById('sr-status');
+    if (!live) return;
+    live.textContent = '';
+    setTimeout(() => { live.textContent = msg; }, 50);
+  }
+
   function copyEmail() {
     const email = 'drakydzn@gmail.com';
     const btn = document.getElementById('copy-btn');
 
     function notifyFail() {
+      announce('No se pudo copiar el correo');
       btn.innerText = 'Cópialo a mano';
       setTimeout(() => { btn.innerText = 'Copiar correo'; }, 2000);
     }
@@ -2465,6 +2485,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     function notifySuccess() {
       const toast = document.getElementById('retro-toast');
       playItemGet();
+      announce('Correo copiado');
 
       btn.innerText = 'Copiado';
       btn.style.background = 'var(--live)';
@@ -2506,47 +2527,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     document.body.removeChild(tempInput);
     ok ? onSuccess() : onFail();
   }
-
-  // ---------- Código de descuento del banner Tenzen ----------
-  (function () {
-    const btn = document.getElementById('tz-code-btn');
-    const hint = document.getElementById('tz-code-hint');
-    if (!btn || !hint) return;
-    let timer;
-
-    function done(ok) {
-      if (ok) { btn.setAttribute('data-state', 'copied'); playItemGet(); }
-      hint.textContent = ok ? 'Copiado' : 'Cópialo a mano';
-      clearTimeout(timer);
-      timer = setTimeout(() => {
-        btn.removeAttribute('data-state');
-        hint.textContent = 'Copiar';
-      }, 1800);
-    }
-
-    function legacyCopy(text) {
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      ta.setAttribute('readonly', '');
-      ta.style.cssText = 'position:fixed;top:-100px;opacity:0;';
-      document.body.appendChild(ta);
-      ta.select();
-      let ok = false;
-      try { ok = document.execCommand('copy'); } catch (e) {}
-      document.body.removeChild(ta);
-      return ok;
-    }
-
-    btn.addEventListener('click', async () => {
-      const code = btn.getAttribute('data-code');
-      try {
-        await navigator.clipboard.writeText(code);
-        done(true);
-      } catch (e) {
-        done(legacyCopy(code));
-      }
-    });
-  })();
 
   // ---------- Reproductor Modal In-situ ----------
   let lastFocusedTrigger = null;
