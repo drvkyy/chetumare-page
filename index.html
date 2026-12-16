@@ -1657,6 +1657,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .translucent-shell { box-shadow: inset 0 0 0 1.5px var(--glass-edge), inset 0 2px 0 rgba(255,255,255,.5), 4px 5px 0 var(--ink), 0 12px 28px rgba(6,4,26,.5); }
   }
   @media (prefers-reduced-motion: reduce) { .destellos i, .hero-portrait { animation: none !important; } .destellos i { opacity: .6; } }
+  .twitch-accent img { height: auto; }  /* antes se estiraba: tomaba el alto 500 del atributo */
+  @media (min-width: 641px) { .twitch-accent { width: 150px; } }
 </style>
 
 </head>
@@ -1868,26 +1870,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p class="vf-note">Instagram (incluye anuncios) · publicado el 4 oct</p>
         </div>
       </div>
-
-      <!-- Adobe: formato ancho -->
-      <button type="button" class="v-lead-cartridge video-trigger" onclick="openVideoModal('8t7EFloFn7A')" data-track="video" data-track-label="8t7EFloFn7A" aria-label="Reproducir: Una persona está a punto de enterrar a Adobe">
-        <span class="v-lead-thumb">
-          <img src="https://i.ytimg.com/vi/8t7EFloFn7A/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
-        </span>
-        <span class="v-lead-details">
-          <span class="v-lead-title">Una persona está a punto de enterrar a Adobe 💀</span>
-        </span>
-      </button>
-
-      <!-- Bodycam, formato horizontal -->
-      <button type="button" class="v-promo-cartridge video-trigger" onclick="openVideoModal('KvYZ5nXEDJU')" data-track="video" data-track-label="KvYZ5nXEDJU" aria-label="Reproducir: ¿Por qué BODYCAM parece real?">
-        <span class="v-promo-thumb">
-          <img src="assets/bodycam.webp" alt="" width="540" height="960" loading="lazy" decoding="async">
-        </span>
-        <span class="v-promo-details">
-          <span class="v-promo-title">¿Por qué BODYCAM parece real? (Te está engañando)</span>
-        </span>
-      </button>
 
     </div>
   </section>
